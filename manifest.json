@@ -1,0 +1,10 @@
+{
+  "name": "Italiano Practice",
+  "short_name": "Italiano",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b1020",
+  "theme_color": "#111827",
+  "description": "A simple offline Italian learning practice app.",
+  "icons": []
+}
