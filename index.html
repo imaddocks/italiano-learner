@@ -3,7 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="theme-color" content="#111827" />
+  <meta name="theme-color" content="#0b1712" />
+  <meta name="description" content="Practise Italian vocabulary, phrases and verbs." />
   <title>Italiano Practice</title>
   <link rel="manifest" href="manifest.json" />
   <link rel="stylesheet" href="styles.css" />
@@ -11,17 +12,17 @@
 <body>
   <header class="app-header">
     <button id="backButton" class="ghost-button hidden" type="button">‹ Back</button>
-    <div>
-      <p class="eyebrow">Italiano</p>
-      <h1 id="pageTitle">Practice</h1>
+    <div class="brand">
+      <span class="flag" role="img" aria-label="Italian flag">🇮🇹</span>
+      <div>
+        <p class="eyebrow">Italiano Practice</p>
+        <h1 id="pageTitle">Practice</h1>
+      </div>
     </div>
+    <button id="themeToggle" class="ghost-button theme-toggle" type="button" aria-label="Switch to light mode"><span aria-hidden="true">☀</span></button>
   </header>
 
-  <main id="app" class="app-shell"></main>
-
-  <footer class="app-footer">
-    <p>Works offline after first visit. Edit <code>data.js</code> to add more words.</p>
-  </footer>
+  <main id="app" class="app-shell"><noscript>Enable JavaScript to use Italiano Practice.</noscript></main>
 
   <script src="data.js"></script>
   <script src="app.js"></script>

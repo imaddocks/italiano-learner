@@ -1,10 +1,13 @@
 {
   "name": "Italiano Practice",
   "short_name": "Italiano",
+  "id": "./",
   "start_url": "./index.html",
+  "scope": "./",
+  "lang": "en",
   "display": "standalone",
-  "background_color": "#0b1020",
-  "theme_color": "#111827",
-  "description": "A simple offline Italian learning practice app.",
+  "background_color": "#0b1712",
+  "theme_color": "#0b1712",
+  "description": "Practise Italian by topic and review missed answers.",
   "icons": []
 }
