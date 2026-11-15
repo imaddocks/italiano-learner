@@ -2944,84 +2944,84 @@ const APP_DATA = {
     {
       "italian": "arancione",
       "english": "orange",
-      "category": "Colours",
+      "category": "Descriptions",
       "note": "Ending does not change"
     },
     {
       "italian": "argento",
       "english": "silver",
-      "category": "Colours",
+      "category": "Descriptions",
       "note": "Ending does not change"
     },
     {
       "italian": "azzurro",
       "english": "light blue",
-      "category": "Colours"
+      "category": "Descriptions"
     },
     {
       "italian": "beige",
       "english": "beige",
-      "category": "Colours",
+      "category": "Descriptions",
       "note": "Ending does not change"
     },
     {
       "italian": "bianco",
       "english": "white",
-      "category": "Colours"
+      "category": "Descriptions"
     },
     {
       "italian": "blu",
       "english": "blue",
-      "category": "Colours",
+      "category": "Descriptions",
       "note": "Ending does not change"
     },
     {
       "italian": "colore",
       "english": "colour",
-      "category": "Colours",
+      "category": "Descriptions",
       "label": "colore (m)"
     },
     {
       "italian": "giallo",
       "english": "yellow",
-      "category": "Colours"
+      "category": "Descriptions"
     },
     {
       "italian": "grigio",
       "english": "grey",
-      "category": "Colours"
+      "category": "Descriptions"
     },
     {
       "italian": "nero",
       "english": "black",
-      "category": "Colours"
+      "category": "Descriptions"
     },
     {
       "italian": "oro",
       "english": "gold",
-      "category": "Colours",
+      "category": "Descriptions",
       "note": "Ending does not change"
     },
     {
       "italian": "rosa",
       "english": "pink",
-      "category": "Colours",
+      "category": "Descriptions",
       "note": "Ending does not change"
     },
     {
       "italian": "rosso",
       "english": "red",
-      "category": "Colours"
+      "category": "Descriptions"
     },
     {
       "italian": "verde",
       "english": "green",
-      "category": "Colours"
+      "category": "Descriptions"
     },
     {
       "italian": "viola",
       "english": "purple",
-      "category": "Colours",
+      "category": "Descriptions",
       "note": "Ending does not change"
     },
     {
@@ -3500,17 +3500,17 @@ const APP_DATA = {
     {
       "italian": "accanto a",
       "english": "next to",
-      "category": "Position and directions"
+      "category": "Places and travel"
     },
     {
       "italian": "davanti a",
       "english": "in front of",
-      "category": "Position and directions"
+      "category": "Places and travel"
     },
     {
       "italian": "destra",
       "english": "right (direction)",
-      "category": "Position and directions",
+      "category": "Places and travel",
       "label": "destra (f)",
       "note": "a destra = on the right",
       "id": "[\"destra\",\"right (a destra = on the right)\"]"
@@ -3518,37 +3518,37 @@ const APP_DATA = {
     {
       "italian": "di fronte a",
       "english": "opposite, in front of",
-      "category": "Position and directions"
+      "category": "Places and travel"
     },
     {
       "italian": "dietro",
       "english": "behind",
-      "category": "Position and directions"
+      "category": "Places and travel"
     },
     {
       "italian": "fuori",
       "english": "outside",
-      "category": "Position and directions"
+      "category": "Places and travel"
     },
     {
       "italian": "in centro",
       "english": "in the town or city centre",
-      "category": "Position and directions"
+      "category": "Places and travel"
     },
     {
       "italian": "lì",
       "english": "there, over there",
-      "category": "Position and directions"
+      "category": "Places and travel"
     },
     {
       "italian": "per strada",
       "english": "in the street, on the way",
-      "category": "Position and directions"
+      "category": "Places and travel"
     },
     {
       "italian": "qua",
       "english": "here",
-      "category": "Position and directions",
+      "category": "Places and travel",
       "label": "qua / qui",
       "alternatives": [
         "qui"
@@ -3557,7 +3557,7 @@ const APP_DATA = {
     {
       "italian": "sinistra",
       "english": "left (direction)",
-      "category": "Position and directions",
+      "category": "Places and travel",
       "label": "sinistra (f)",
       "note": "a sinistra = on the left",
       "id": "[\"sinistra\",\"left (a sinistra = on the left)\"]"
@@ -3565,17 +3565,17 @@ const APP_DATA = {
     {
       "italian": "sopra",
       "english": "above, on top",
-      "category": "Position and directions"
+      "category": "Places and travel"
     },
     {
       "italian": "sotto",
       "english": "under, below",
-      "category": "Position and directions"
+      "category": "Places and travel"
     },
     {
       "italian": "vicino a",
       "english": "near",
-      "category": "Position and directions"
+      "category": "Places and travel"
     },
     {
       "italian": "abile",
@@ -3871,381 +3871,381 @@ const APP_DATA = {
     {
       "italian": "un",
       "english": "a, an (masculine)",
-      "category": "Basics",
+      "category": "Everyday expressions",
       "id": "[\"un\",\"a / an (masculine)\"]"
     },
     {
       "italian": "una",
       "english": "a, an (feminine)",
-      "category": "Basics",
+      "category": "Everyday expressions",
       "id": "[\"una\",\"a / an (feminine)\"]"
     },
     {
       "italian": "il",
       "english": "the (masculine)",
-      "category": "Basics"
+      "category": "Everyday expressions"
     },
     {
       "italian": "la",
       "english": "the (feminine)",
-      "category": "Basics"
+      "category": "Everyday expressions"
     },
     {
       "italian": "lei",
       "english": "you (formal)",
-      "category": "Basics"
+      "category": "Everyday expressions"
     },
     {
       "italian": "è",
       "english": "is",
-      "category": "Basics",
+      "category": "Everyday expressions",
       "note": "Sounds like eh"
     },
     {
       "italian": "e",
       "english": "and",
-      "category": "Basics",
+      "category": "Everyday expressions",
       "note": "Sounds like eh"
     },
     {
       "italian": "o",
       "english": "or",
-      "category": "Basics",
+      "category": "Everyday expressions",
       "note": "Sounds like oh"
     },
     {
       "italian": "questo",
       "english": "this (masculine)",
-      "category": "Basics"
+      "category": "Everyday expressions"
     },
     {
       "italian": "questa",
       "english": "this (feminine)",
-      "category": "Basics"
+      "category": "Everyday expressions"
     },
     {
       "italian": "questo è",
       "english": "this is",
-      "category": "Basics"
+      "category": "Everyday expressions"
     },
     {
       "italian": "chi",
       "english": "who",
-      "category": "Small Words"
+      "category": "Everyday expressions"
     },
     {
       "italian": "come",
       "english": "how",
-      "category": "Small Words"
+      "category": "Everyday expressions"
     },
     {
       "italian": "quale",
       "english": "which",
-      "category": "Small Words"
+      "category": "Everyday expressions"
     },
     {
       "italian": "quanto",
       "english": "how much",
-      "category": "Small Words"
+      "category": "Everyday expressions"
     },
     {
       "italian": "che",
       "english": "that, what",
-      "category": "Small Words",
+      "category": "Everyday expressions",
       "id": "[\"che\",\"that / what\"]"
     },
     {
       "italian": "dove",
       "english": "where",
-      "category": "Small Words"
+      "category": "Everyday expressions"
     },
     {
       "italian": "quando",
       "english": "when",
-      "category": "Small Words"
+      "category": "Everyday expressions"
     },
     {
       "italian": "c’è",
       "english": "there is, there’s",
-      "category": "Small Words",
+      "category": "Everyday expressions",
       "id": "[\"c’è\",\"there is / there’s\"]"
     },
     {
       "italian": "ci sono",
       "english": "there are",
-      "category": "Small Words"
+      "category": "Everyday expressions"
     },
     {
       "italian": "su",
       "english": "on",
-      "category": "Small Words"
+      "category": "Everyday expressions"
     },
     {
       "italian": "anche",
       "english": "also, too",
-      "category": "Small Words",
+      "category": "Everyday expressions",
       "id": "[\"anche\",\"also / too\"]"
     },
     {
       "italian": "solo",
       "english": "only",
-      "category": "Small Words"
+      "category": "Everyday expressions"
     },
     {
       "italian": "perché",
       "english": "because, why",
-      "category": "Small Words",
+      "category": "Everyday expressions",
       "id": "[\"perché\",\"because / why\"]"
     },
     {
       "italian": "poi",
       "english": "then",
-      "category": "Small Words"
+      "category": "Everyday expressions"
     },
     {
       "italian": "ma",
       "english": "but",
-      "category": "Small Words"
+      "category": "Everyday expressions"
     },
     {
       "italian": "non",
       "english": "not",
-      "category": "Small Words"
+      "category": "Everyday expressions"
     },
     {
       "italian": "dopo",
       "english": "after, later",
-      "category": "Small Words",
+      "category": "Everyday expressions",
       "id": "[\"dopo\",\"after / later\"]"
     },
     {
       "italian": "più",
       "english": "more",
-      "category": "Small Words"
+      "category": "Everyday expressions"
     },
     {
       "italian": "troppo",
       "english": "too, too much",
-      "category": "Small Words",
+      "category": "Everyday expressions",
       "id": "[\"troppo\",\"too / too much\"]"
     },
     {
       "italian": "qualcosa",
       "english": "something",
-      "category": "Small Words"
+      "category": "Everyday expressions"
     },
     {
       "italian": "gli",
       "english": "the (plural masculine)",
-      "category": "Small Words"
+      "category": "Everyday expressions"
     },
     {
       "italian": "da",
       "english": "from",
-      "category": "Small Words"
+      "category": "Everyday expressions"
     },
     {
       "italian": "allora",
       "english": "so, well then",
-      "category": "Small Words",
+      "category": "Everyday expressions",
       "id": "[\"allora\",\"so / well then\"]"
     },
     {
       "italian": "purtroppo",
       "english": "unfortunately",
-      "category": "Small Words"
+      "category": "Everyday expressions"
     },
     {
       "italian": "dei",
       "english": "some",
-      "category": "Small Words"
+      "category": "Everyday expressions"
     },
     {
       "italian": "quindi",
       "english": "so, therefore",
-      "category": "Small Words",
+      "category": "Everyday expressions",
       "id": "[\"quindi\",\"so / therefore\"]"
     },
     {
       "italian": "altro",
       "english": "other",
-      "category": "Small Words"
+      "category": "Everyday expressions"
     },
     {
       "italian": "insieme",
       "english": "together",
-      "category": "Small Words"
+      "category": "Everyday expressions"
     },
     {
       "italian": "questi",
       "english": "these",
-      "category": "Small Words"
+      "category": "Everyday expressions"
     },
     {
       "italian": "davvero",
       "english": "really",
-      "category": "Small Words"
+      "category": "Everyday expressions"
     },
     {
       "italian": "esatto",
       "english": "exactly",
-      "category": "Small Words"
+      "category": "Everyday expressions"
     },
     {
       "italian": "ancora",
       "english": "still, again",
-      "category": "Small Words",
+      "category": "Everyday expressions",
       "id": "[\"ancora\",\"still / again\"]"
     },
     {
       "italian": "forse",
       "english": "maybe",
-      "category": "Time"
+      "category": "Time and frequency"
     },
     {
       "italian": "ogni",
       "english": "every",
-      "category": "Time"
+      "category": "Time and frequency"
     },
     {
       "italian": "il prossimo",
       "english": "next",
-      "category": "Time"
+      "category": "Time and frequency"
     },
     {
       "italian": "l’appuntamento",
       "english": "appointment",
-      "category": "Time"
+      "category": "Time and frequency"
     },
     {
       "italian": "fratelli",
       "english": "brothers, siblings",
-      "category": "People",
+      "category": "People and family",
       "id": "[\"fratelli\",\"brothers / siblings\"]"
     },
     {
       "italian": "la mia famiglia",
       "english": "my family",
-      "category": "People"
+      "category": "People and family"
     },
     {
       "italian": "nipoti",
       "english": "grandchildren, nieces, nephews",
-      "category": "People",
+      "category": "People and family",
       "id": "[\"nipoti\",\"grandchildren / nieces / nephews\"]"
     },
     {
       "italian": "ragazzi",
       "english": "guys, boys, kids",
-      "category": "People",
+      "category": "People and family",
       "id": "[\"ragazzi\",\"guys / boys / kids\"]"
     },
     {
       "italian": "il professore",
       "english": "the professor, teacher (male)",
-      "category": "People",
+      "category": "People and family",
       "id": "[\"il professore\",\"the professor / teacher (male)\"]"
     },
     {
       "italian": "la professoressa",
       "english": "the professor, teacher (female)",
-      "category": "People",
+      "category": "People and family",
       "id": "[\"la professoressa\",\"the professor / teacher (female)\"]"
     },
     {
       "italian": "il cuoco",
       "english": "the cook (male)",
-      "category": "People"
+      "category": "People and family"
     },
     {
       "italian": "la cuoca",
       "english": "the cook (female)",
-      "category": "People"
+      "category": "People and family"
     },
     {
       "italian": "il dottore",
       "english": "the doctor (male)",
-      "category": "People"
+      "category": "People and family"
     },
     {
       "italian": "la dottoressa",
       "english": "the doctor (female)",
-      "category": "People"
+      "category": "People and family"
     },
     {
       "italian": "la stazione",
       "english": "station",
-      "category": "Places"
+      "category": "Places and travel"
     },
     {
       "italian": "camicie",
       "english": "shirts",
-      "category": "Clothing"
+      "category": "Clothes and accessories"
     },
     {
       "italian": "gonne",
       "english": "skirts",
-      "category": "Clothing"
+      "category": "Clothes and accessories"
     },
     {
       "italian": "guanti",
       "english": "gloves",
-      "category": "Clothing"
+      "category": "Clothes and accessories"
     },
     {
       "italian": "scarpe",
       "english": "shoes",
-      "category": "Clothing"
+      "category": "Clothes and accessories"
     },
     {
       "italian": "stivali",
       "english": "boots",
-      "category": "Clothing"
+      "category": "Clothes and accessories"
     },
     {
       "italian": "taglie",
       "english": "sizes",
-      "category": "Clothing"
+      "category": "Clothes and accessories"
     },
     {
       "italian": "vestiti",
       "english": "clothes",
-      "category": "Clothing"
+      "category": "Clothes and accessories"
     },
     {
       "italian": "carta di credito",
       "english": "credit card",
-      "category": "Objects"
+      "category": "Shopping objects and other nouns"
     },
     {
       "italian": "chiavi",
       "english": "keys",
-      "category": "Objects"
+      "category": "Shopping objects and other nouns"
     },
     {
       "italian": "mobili",
       "english": "furniture",
-      "category": "Objects"
+      "category": "Shopping objects and other nouns"
     },
     {
       "italian": "ceci",
       "english": "chickpeas",
-      "category": "Food"
+      "category": "Food drink and dining"
     },
     {
       "italian": "come primo",
       "english": "as a first course",
-      "category": "Restaurant"
+      "category": "Food drink and dining"
     },
     {
       "italian": "come secondo",
       "english": "as a second course",
-      "category": "Restaurant"
+      "category": "Food drink and dining"
     },
     {
       "italian": "come dolce",
       "english": "for dessert",
-      "category": "Restaurant"
+      "category": "Food drink and dining"
     },
     {
       "italian": "aperto / aperta",
@@ -4334,66 +4334,1813 @@ const APP_DATA = {
     {
       "italian": "azzurro / azzurra",
       "english": "light blue",
-      "category": "Colours"
+      "category": "Descriptions"
     },
     {
       "italian": "bianco / bianca",
       "english": "white",
-      "category": "Colours"
+      "category": "Descriptions"
     },
     {
       "italian": "giallo / gialla",
       "english": "yellow",
-      "category": "Colours"
+      "category": "Descriptions"
     },
     {
       "italian": "grigio / grigia",
       "english": "grey",
-      "category": "Colours"
+      "category": "Descriptions"
     },
     {
       "italian": "nero / nera",
       "english": "black",
-      "category": "Colours"
+      "category": "Descriptions"
     },
     {
       "italian": "rosso / rossa",
       "english": "red",
-      "category": "Colours"
+      "category": "Descriptions"
     },
     {
       "italian": "in offerta",
       "english": "on sale",
-      "category": "Shopping"
+      "category": "Shopping objects and other nouns"
     },
     {
-      "italian": "due",
-      "english": "two",
+      "italian": "bambina",
+      "english": "female child",
+      "category": "People and family"
+    },
+    {
+      "italian": "adolescente",
+      "english": "teenager",
+      "category": "People and family"
+    },
+    {
+      "italian": "adulto",
+      "english": "adult",
+      "category": "People and family"
+    },
+    {
+      "italian": "bisnonno",
+      "english": "great-grandfather",
+      "category": "People and family"
+    },
+    {
+      "italian": "bisnonna",
+      "english": "great-grandmother",
+      "category": "People and family"
+    },
+    {
+      "italian": "suocero",
+      "english": "father-in-law",
+      "category": "People and family"
+    },
+    {
+      "italian": "suocera",
+      "english": "mother-in-law",
+      "category": "People and family"
+    },
+    {
+      "italian": "cognato",
+      "english": "brother-in-law",
+      "category": "People and family"
+    },
+    {
+      "italian": "cognata",
+      "english": "sister-in-law",
+      "category": "People and family"
+    },
+    {
+      "italian": "gemello",
+      "english": "twin",
+      "category": "People and family"
+    },
+    {
+      "italian": "figliastro",
+      "english": "stepson",
+      "category": "People and family"
+    },
+    {
+      "italian": "figliastra",
+      "english": "stepdaughter",
+      "category": "People and family"
+    },
+    {
+      "italian": "ape",
+      "english": "bee",
+      "category": "Animals and nature"
+    },
+    {
+      "italian": "farfalla",
+      "english": "butterfly",
+      "category": "Animals and nature"
+    },
+    {
+      "italian": "formica",
+      "english": "ant",
+      "category": "Animals and nature"
+    },
+    {
+      "italian": "ragno",
+      "english": "spider",
+      "category": "Animals and nature"
+    },
+    {
+      "italian": "lumaca",
+      "english": "snail",
+      "category": "Animals and nature"
+    },
+    {
+      "italian": "tartaruga",
+      "english": "turtle",
+      "category": "Animals and nature"
+    },
+    {
+      "italian": "serpente",
+      "english": "snake",
+      "category": "Animals and nature"
+    },
+    {
+      "italian": "rana",
+      "english": "frog",
+      "category": "Animals and nature"
+    },
+    {
+      "italian": "coccodrillo",
+      "english": "crocodile",
+      "category": "Animals and nature"
+    },
+    {
+      "italian": "delfino",
+      "english": "dolphin",
+      "category": "Animals and nature"
+    },
+    {
+      "italian": "balena",
+      "english": "whale",
+      "category": "Animals and nature"
+    },
+    {
+      "italian": "polpo",
+      "english": "octopus",
+      "category": "Animals and nature"
+    },
+    {
+      "italian": "gabbiano",
+      "english": "seagull",
+      "category": "Animals and nature"
+    },
+    {
+      "italian": "pinguino",
+      "english": "penguin",
+      "category": "Animals and nature"
+    },
+    {
+      "italian": "gallina",
+      "english": "hen",
+      "category": "Animals and nature"
+    },
+    {
+      "italian": "anatra",
+      "english": "duck",
+      "category": "Animals and nature"
+    },
+    {
+      "italian": "capra",
+      "english": "goat",
+      "category": "Animals and nature"
+    },
+    {
+      "italian": "asino",
+      "english": "donkey",
+      "category": "Animals and nature"
+    },
+    {
+      "italian": "zebra",
+      "english": "zebra",
+      "category": "Animals and nature"
+    },
+    {
+      "italian": "rinoceronte",
+      "english": "rhinoceros",
+      "category": "Animals and nature"
+    },
+    {
+      "italian": "riccio",
+      "english": "hedgehog",
+      "category": "Animals and nature"
+    },
+    {
+      "italian": "pipistrello",
+      "english": "bat",
+      "category": "Animals and nature"
+    },
+    {
+      "italian": "scoiattolo",
+      "english": "squirrel",
+      "category": "Animals and nature"
+    },
+    {
+      "italian": "Francia",
+      "english": "France",
+      "category": "Countries cities and languages"
+    },
+    {
+      "italian": "Germania",
+      "english": "Germany",
+      "category": "Countries cities and languages"
+    },
+    {
+      "italian": "Portogallo",
+      "english": "Portugal",
+      "category": "Countries cities and languages"
+    },
+    {
+      "italian": "Grecia",
+      "english": "Greece",
+      "category": "Countries cities and languages"
+    },
+    {
+      "italian": "Irlanda",
+      "english": "Ireland",
+      "category": "Countries cities and languages"
+    },
+    {
+      "italian": "Scozia",
+      "english": "Scotland",
+      "category": "Countries cities and languages"
+    },
+    {
+      "italian": "Galles",
+      "english": "Wales",
+      "category": "Countries cities and languages"
+    },
+    {
+      "italian": "Austria",
+      "english": "Austria",
+      "category": "Countries cities and languages"
+    },
+    {
+      "italian": "Belgio",
+      "english": "Belgium",
+      "category": "Countries cities and languages"
+    },
+    {
+      "italian": "Paesi Bassi",
+      "english": "Netherlands",
+      "category": "Countries cities and languages"
+    },
+    {
+      "italian": "Danimarca",
+      "english": "Denmark",
+      "category": "Countries cities and languages"
+    },
+    {
+      "italian": "Svezia",
+      "english": "Sweden",
+      "category": "Countries cities and languages"
+    },
+    {
+      "italian": "Norvegia",
+      "english": "Norway",
+      "category": "Countries cities and languages"
+    },
+    {
+      "italian": "Finlandia",
+      "english": "Finland",
+      "category": "Countries cities and languages"
+    },
+    {
+      "italian": "Polonia",
+      "english": "Poland",
+      "category": "Countries cities and languages"
+    },
+    {
+      "italian": "Ungheria",
+      "english": "Hungary",
+      "category": "Countries cities and languages"
+    },
+    {
+      "italian": "Croazia",
+      "english": "Croatia",
+      "category": "Countries cities and languages"
+    },
+    {
+      "italian": "Romania",
+      "english": "Romania",
+      "category": "Countries cities and languages"
+    },
+    {
+      "italian": "Turchia",
+      "english": "Turkey",
+      "category": "Countries cities and languages"
+    },
+    {
+      "italian": "Giappone",
+      "english": "Japan",
+      "category": "Countries cities and languages"
+    },
+    {
+      "italian": "Cina",
+      "english": "China",
+      "category": "Countries cities and languages"
+    },
+    {
+      "italian": "India",
+      "english": "India",
+      "category": "Countries cities and languages"
+    },
+    {
+      "italian": "Canada",
+      "english": "Canada",
+      "category": "Countries cities and languages"
+    },
+    {
+      "italian": "Messico",
+      "english": "Mexico",
+      "category": "Countries cities and languages"
+    },
+    {
+      "italian": "Brasile",
+      "english": "Brazil",
+      "category": "Countries cities and languages"
+    },
+    {
+      "italian": "Argentina",
+      "english": "Argentina",
+      "category": "Countries cities and languages"
+    },
+    {
+      "italian": "Australia",
+      "english": "Australia",
+      "category": "Countries cities and languages"
+    },
+    {
+      "italian": "Nuova Zelanda",
+      "english": "New Zealand",
+      "category": "Countries cities and languages"
+    },
+    {
+      "italian": "Egitto",
+      "english": "Egypt",
+      "category": "Countries cities and languages"
+    },
+    {
+      "italian": "Marocco",
+      "english": "Morocco",
+      "category": "Countries cities and languages"
+    },
+    {
+      "italian": "Regno Unito",
+      "english": "United Kingdom",
+      "category": "Countries cities and languages"
+    },
+    {
+      "italian": "Stati Uniti",
+      "english": "United States",
+      "category": "Countries cities and languages"
+    },
+    {
+      "italian": "coperta",
+      "english": "blanket",
+      "category": "Home and household"
+    },
+    {
+      "italian": "lenzuolo",
+      "english": "bed sheet",
+      "category": "Home and household"
+    },
+    {
+      "italian": "materasso",
+      "english": "mattress",
+      "category": "Home and household"
+    },
+    {
+      "italian": "cuscino",
+      "english": "pillow",
+      "category": "Home and household"
+    },
+    {
+      "italian": "comodino",
+      "english": "bedside table",
+      "category": "Home and household"
+    },
+    {
+      "italian": "mensola",
+      "english": "shelf",
+      "category": "Home and household"
+    },
+    {
+      "italian": "cassetto",
+      "english": "drawer",
+      "category": "Home and household"
+    },
+    {
+      "italian": "cassettiera",
+      "english": "chest of drawers",
+      "category": "Home and household"
+    },
+    {
+      "italian": "interruttore",
+      "english": "light switch",
+      "category": "Home and household"
+    },
+    {
+      "italian": "presa",
+      "english": "electrical socket",
+      "category": "Home and household"
+    },
+    {
+      "italian": "rubinetto",
+      "english": "tap",
+      "category": "Home and household"
+    },
+    {
+      "italian": "vasca",
+      "english": "bathtub",
+      "category": "Home and household"
+    },
+    {
+      "italian": "secchio",
+      "english": "bucket",
+      "category": "Home and household"
+    },
+    {
+      "italian": "spugna",
+      "english": "sponge",
+      "category": "Home and household"
+    },
+    {
+      "italian": "straccio",
+      "english": "cleaning cloth",
+      "category": "Home and household"
+    },
+    {
+      "italian": "ferro da stiro",
+      "english": "iron",
+      "category": "Home and household"
+    },
+    {
+      "italian": "aspirapolvere",
+      "english": "vacuum cleaner",
+      "category": "Home and household"
+    },
+    {
+      "italian": "zerbino",
+      "english": "doormat",
+      "category": "Home and household"
+    },
+    {
+      "italian": "soffitto",
+      "english": "ceiling",
+      "category": "Home and household"
+    },
+    {
+      "italian": "parete",
+      "english": "wall",
+      "category": "Home and household"
+    },
+    {
+      "italian": "felpa",
+      "english": "sweatshirt",
+      "category": "Clothes and accessories"
+    },
+    {
+      "italian": "cravatta",
+      "english": "tie",
+      "category": "Clothes and accessories"
+    },
+    {
+      "italian": "berretto",
+      "english": "cap",
+      "category": "Clothes and accessories"
+    },
+    {
+      "italian": "impermeabile",
+      "english": "raincoat",
+      "category": "Clothes and accessories"
+    },
+    {
+      "italian": "ombrellino",
+      "english": "parasol",
+      "category": "Clothes and accessories"
+    },
+    {
+      "italian": "canottiera",
+      "english": "vest top",
+      "category": "Clothes and accessories"
+    },
+    {
+      "italian": "reggiseno",
+      "english": "bra",
+      "category": "Clothes and accessories"
+    },
+    {
+      "italian": "mutande",
+      "english": "underpants",
+      "category": "Clothes and accessories"
+    },
+    {
+      "italian": "collant",
+      "english": "tights",
+      "category": "Clothes and accessories"
+    },
+    {
+      "italian": "bikini",
+      "english": "bikini",
+      "category": "Clothes and accessories"
+    },
+    {
+      "italian": "ciabatte",
+      "english": "slippers",
+      "category": "Clothes and accessories"
+    },
+    {
+      "italian": "sandali",
+      "english": "sandals",
+      "category": "Clothes and accessories"
+    },
+    {
+      "italian": "scarpe da ginnastica",
+      "english": "trainers",
+      "category": "Clothes and accessories"
+    },
+    {
+      "italian": "orecchini",
+      "english": "earrings",
+      "category": "Clothes and accessories"
+    },
+    {
+      "italian": "spilla",
+      "english": "brooch",
+      "category": "Clothes and accessories"
+    },
+    {
+      "italian": "bretelle",
+      "english": "braces",
+      "category": "Clothes and accessories"
+    },
+    {
+      "italian": "tuta",
+      "english": "tracksuit",
+      "category": "Clothes and accessories"
+    },
+    {
+      "italian": "giubbotto",
+      "english": "short jacket",
+      "category": "Clothes and accessories"
+    },
+    {
+      "italian": "braccio",
+      "english": "arm",
+      "category": "Body care and health"
+    },
+    {
+      "italian": "gomito",
+      "english": "elbow",
+      "category": "Body care and health"
+    },
+    {
+      "italian": "polso",
+      "english": "wrist",
+      "category": "Body care and health"
+    },
+    {
+      "italian": "dito",
+      "english": "finger",
+      "category": "Body care and health"
+    },
+    {
+      "italian": "unghia",
+      "english": "fingernail",
+      "category": "Body care and health"
+    },
+    {
+      "italian": "ginocchio",
+      "english": "knee",
+      "category": "Body care and health"
+    },
+    {
+      "italian": "caviglia",
+      "english": "ankle",
+      "category": "Body care and health"
+    },
+    {
+      "italian": "collo",
+      "english": "neck",
+      "category": "Body care and health"
+    },
+    {
+      "italian": "spalla",
+      "english": "shoulder",
+      "category": "Body care and health"
+    },
+    {
+      "italian": "schiena",
+      "english": "back",
+      "category": "Body care and health"
+    },
+    {
+      "italian": "petto",
+      "english": "chest",
+      "category": "Body care and health"
+    },
+    {
+      "italian": "pancia",
+      "english": "belly",
+      "category": "Body care and health"
+    },
+    {
+      "italian": "orecchio",
+      "english": "ear",
+      "category": "Body care and health"
+    },
+    {
+      "italian": "dente",
+      "english": "tooth",
+      "category": "Body care and health"
+    },
+    {
+      "italian": "lingua",
+      "english": "tongue",
+      "category": "Body care and health"
+    },
+    {
+      "italian": "labbro",
+      "english": "lip",
+      "category": "Body care and health"
+    },
+    {
+      "italian": "guancia",
+      "english": "cheek",
+      "category": "Body care and health"
+    },
+    {
+      "italian": "mento",
+      "english": "chin",
+      "category": "Body care and health"
+    },
+    {
+      "italian": "fronte",
+      "english": "forehead",
+      "category": "Body care and health"
+    },
+    {
+      "italian": "sopracciglio",
+      "english": "eyebrow",
+      "category": "Body care and health"
+    },
+    {
+      "italian": "barba",
+      "english": "beard",
+      "category": "Body care and health"
+    },
+    {
+      "italian": "baffi",
+      "english": "moustache",
+      "category": "Body care and health"
+    },
+    {
+      "italian": "cuore",
+      "english": "heart",
+      "category": "Body care and health"
+    },
+    {
+      "italian": "sangue",
+      "english": "blood",
+      "category": "Body care and health"
+    },
+    {
+      "italian": "osso",
+      "english": "bone",
+      "category": "Body care and health"
+    },
+    {
+      "italian": "tosse",
+      "english": "cough",
+      "category": "Body care and health"
+    },
+    {
+      "italian": "raffreddore",
+      "english": "cold (illness)",
+      "category": "Body care and health"
+    },
+    {
+      "italian": "cerotto",
+      "english": "plaster",
+      "category": "Body care and health"
+    },
+    {
+      "italian": "fasciatura",
+      "english": "bandage",
+      "category": "Body care and health"
+    },
+    {
+      "italian": "medicina",
+      "english": "medicine",
+      "category": "Body care and health"
+    },
+    {
+      "italian": "alunno",
+      "english": "pupil",
+      "category": "School and work"
+    },
+    {
+      "italian": "studente",
+      "english": "student",
+      "category": "School and work"
+    },
+    {
+      "italian": "insegnante",
+      "english": "teacher",
+      "category": "School and work"
+    },
+    {
+      "italian": "preside",
+      "english": "headteacher",
+      "category": "School and work"
+    },
+    {
+      "italian": "aula",
+      "english": "classroom",
+      "category": "School and work"
+    },
+    {
+      "italian": "astuccio",
+      "english": "pencil case",
+      "category": "School and work"
+    },
+    {
+      "italian": "gomma",
+      "english": "eraser",
+      "category": "School and work"
+    },
+    {
+      "italian": "righello",
+      "english": "ruler",
+      "category": "School and work"
+    },
+    {
+      "italian": "cartella",
+      "english": "folder",
+      "category": "School and work"
+    },
+    {
+      "italian": "libro di testo",
+      "english": "textbook",
+      "category": "School and work"
+    },
+    {
+      "italian": "voto",
+      "english": "grade",
+      "category": "School and work"
+    },
+    {
+      "italian": "pagella",
+      "english": "school report",
+      "category": "School and work"
+    },
+    {
+      "italian": "ricreazione",
+      "english": "school break",
+      "category": "School and work"
+    },
+    {
+      "italian": "intervallo",
+      "english": "break",
+      "category": "School and work"
+    },
+    {
+      "italian": "tesi",
+      "english": "thesis",
+      "category": "School and work"
+    },
+    {
+      "italian": "laurea",
+      "english": "university degree",
+      "category": "School and work"
+    },
+    {
+      "italian": "laboratorio",
+      "english": "laboratory",
+      "category": "School and work"
+    },
+    {
+      "italian": "azienda",
+      "english": "company",
+      "category": "School and work"
+    },
+    {
+      "italian": "contratto",
+      "english": "contract",
+      "category": "School and work"
+    },
+    {
+      "italian": "stipendio",
+      "english": "salary",
+      "category": "School and work"
+    },
+    {
+      "italian": "turno",
+      "english": "shift",
+      "category": "School and work"
+    },
+    {
+      "italian": "scadenza",
+      "english": "deadline",
+      "category": "School and work"
+    },
+    {
+      "italian": "consegna",
+      "english": "delivery or hand-in",
+      "category": "School and work"
+    },
+    {
+      "italian": "tirocinio",
+      "english": "internship",
+      "category": "School and work"
+    },
+    {
+      "italian": "orario di lavoro",
+      "english": "working hours",
+      "category": "School and work"
+    },
+    {
+      "italian": "calcio",
+      "english": "football",
+      "category": "Sports arts and occasions"
+    },
+    {
+      "italian": "basket",
+      "english": "basketball",
+      "category": "Sports arts and occasions"
+    },
+    {
+      "italian": "nuoto",
+      "english": "swimming",
+      "category": "Sports arts and occasions"
+    },
+    {
+      "italian": "atletica",
+      "english": "athletics",
+      "category": "Sports arts and occasions"
+    },
+    {
+      "italian": "ciclismo",
+      "english": "cycling",
+      "category": "Sports arts and occasions"
+    },
+    {
+      "italian": "scherma",
+      "english": "fencing",
+      "category": "Sports arts and occasions"
+    },
+    {
+      "italian": "pugilato",
+      "english": "boxing",
+      "category": "Sports arts and occasions"
+    },
+    {
+      "italian": "sci",
+      "english": "skiing",
+      "category": "Sports arts and occasions"
+    },
+    {
+      "italian": "pattinaggio",
+      "english": "skating",
+      "category": "Sports arts and occasions"
+    },
+    {
+      "italian": "gara",
+      "english": "competition",
+      "category": "Sports arts and occasions"
+    },
+    {
+      "italian": "allenamento",
+      "english": "training session",
+      "category": "Sports arts and occasions"
+    },
+    {
+      "italian": "arbitro",
+      "english": "referee",
+      "category": "Sports arts and occasions"
+    },
+    {
+      "italian": "allenatore",
+      "english": "coach",
+      "category": "Sports arts and occasions"
+    },
+    {
+      "italian": "stadio",
+      "english": "stadium",
+      "category": "Sports arts and occasions"
+    },
+    {
+      "italian": "campo da tennis",
+      "english": "tennis court",
+      "category": "Sports arts and occasions"
+    },
+    {
+      "italian": "medaglia",
+      "english": "medal",
+      "category": "Sports arts and occasions"
+    },
+    {
+      "italian": "trofeo",
+      "english": "trophy",
+      "category": "Sports arts and occasions"
+    },
+    {
+      "italian": "pareggio",
+      "english": "draw (sport)",
+      "category": "Sports arts and occasions"
+    },
+    {
+      "italian": "almeno",
+      "english": "at least",
+      "category": "Everyday expressions"
+    },
+    {
+      "italian": "inoltre",
+      "english": "moreover",
+      "category": "Everyday expressions"
+    },
+    {
+      "italian": "perfino",
+      "english": "even",
+      "category": "Everyday expressions"
+    },
+    {
+      "italian": "circa",
+      "english": "approximately",
+      "category": "Everyday expressions"
+    },
+    {
+      "italian": "quasi",
+      "english": "almost",
+      "category": "Everyday expressions"
+    },
+    {
+      "italian": "appena",
+      "english": "just",
+      "category": "Everyday expressions"
+    },
+    {
+      "italian": "magari",
+      "english": "maybe or if only",
+      "category": "Everyday expressions"
+    },
+    {
+      "italian": "infatti",
+      "english": "in fact",
+      "category": "Everyday expressions"
+    },
+    {
+      "italian": "altrimenti",
+      "english": "otherwise",
+      "category": "Everyday expressions"
+    },
+    {
+      "italian": "perciò",
+      "english": "therefore",
+      "category": "Everyday expressions"
+    },
+    {
+      "italian": "niente",
+      "english": "nothing",
+      "category": "Everyday expressions"
+    },
+    {
+      "italian": "nessun",
+      "english": "not any",
+      "category": "Everyday expressions"
+    },
+    {
+      "italian": "ognuno",
+      "english": "each person",
+      "category": "Everyday expressions"
+    },
+    {
+      "italian": "entrambi",
+      "english": "both",
+      "category": "Everyday expressions"
+    },
+    {
+      "italian": "carrello",
+      "english": "shopping trolley",
+      "category": "Shopping objects and other nouns"
+    },
+    {
+      "italian": "cestino",
+      "english": "basket",
+      "category": "Shopping objects and other nouns"
+    },
+    {
+      "italian": "sconto",
+      "english": "discount",
+      "category": "Shopping objects and other nouns"
+    },
+    {
+      "italian": "rimborso",
+      "english": "refund",
+      "category": "Shopping objects and other nouns"
+    },
+    {
+      "italian": "saldo",
+      "english": "sale price",
+      "category": "Shopping objects and other nouns"
+    },
+    {
+      "italian": "etichetta",
+      "english": "label",
+      "category": "Shopping objects and other nouns"
+    },
+    {
+      "italian": "codice a barre",
+      "english": "barcode",
+      "category": "Shopping objects and other nouns"
+    },
+    {
+      "italian": "contanti",
+      "english": "cash",
+      "category": "Shopping objects and other nouns"
+    },
+    {
+      "italian": "binario",
+      "english": "platform track",
+      "category": "Places and travel"
+    },
+    {
+      "italian": "marciapiede",
+      "english": "pavement",
+      "category": "Places and travel"
+    },
+    {
+      "italian": "incrocio",
+      "english": "junction",
+      "category": "Places and travel"
+    },
+    {
+      "italian": "semaforo",
+      "english": "traffic light",
+      "category": "Places and travel"
+    },
+    {
+      "italian": "rotatoria",
+      "english": "roundabout",
+      "category": "Places and travel"
+    },
+    {
+      "italian": "pedaggio",
+      "english": "toll",
+      "category": "Places and travel"
+    },
+    {
+      "italian": "albicocca",
+      "english": "apricot",
+      "category": "Food drink and dining"
+    },
+    {
+      "italian": "pesca",
+      "english": "peach",
+      "category": "Food drink and dining"
+    },
+    {
+      "italian": "ciliegia",
+      "english": "cherry",
+      "category": "Food drink and dining"
+    },
+    {
+      "italian": "ananas",
+      "english": "pineapple",
+      "category": "Food drink and dining"
+    },
+    {
+      "italian": "avocado",
+      "english": "avocado",
+      "category": "Food drink and dining"
+    },
+    {
+      "italian": "zucchina",
+      "english": "courgette",
+      "category": "Food drink and dining"
+    },
+    {
+      "italian": "broccoli",
+      "english": "broccoli",
+      "category": "Food drink and dining"
+    },
+    {
+      "italian": "piselli",
+      "english": "peas",
+      "category": "Food drink and dining"
+    },
+    {
+      "italian": "ceci tostati",
+      "english": "roasted chickpeas",
+      "category": "Food drink and dining"
+    },
+    {
+      "italian": "mandorla",
+      "english": "almond",
+      "category": "Food drink and dining"
+    },
+    {
+      "italian": "sereno",
+      "english": "serene",
+      "category": "Descriptions"
+    },
+    {
+      "italian": "sollevato",
+      "english": "relieved",
+      "category": "Descriptions"
+    },
+    {
+      "italian": "deluso",
+      "english": "disappointed",
+      "category": "Descriptions"
+    },
+    {
+      "italian": "nervoso",
+      "english": "nervous",
+      "category": "Descriptions"
+    },
+    {
+      "italian": "imbarazzato",
+      "english": "embarrassed",
+      "category": "Descriptions"
+    },
+    {
+      "italian": "orgoglioso",
+      "english": "proud",
+      "category": "Descriptions"
+    },
+    {
+      "italian": "geloso",
+      "english": "jealous",
+      "category": "Descriptions"
+    },
+    {
+      "italian": "sorpreso",
+      "english": "surprised",
+      "category": "Descriptions"
+    },
+    {
+      "italian": "alba",
+      "english": "dawn",
+      "category": "Time and frequency"
+    },
+    {
+      "italian": "tramonto",
+      "english": "sunset",
+      "category": "Time and frequency"
+    },
+    {
+      "italian": "decennio",
+      "english": "decade",
+      "category": "Time and frequency"
+    },
+    {
+      "italian": "secolo",
+      "english": "century",
+      "category": "Time and frequency"
+    },
+    {
+      "italian": "millennio",
+      "english": "millennium",
+      "category": "Time and frequency"
+    },
+    {
+      "italian": "giornata",
+      "english": "day or daytime",
+      "category": "Time and frequency"
+    },
+    {
+      "italian": "accessibile",
+      "english": "accessible",
+      "category": "Word building examples"
+    },
+    {
+      "italian": "incredibile",
+      "english": "incredible",
+      "category": "Word building examples"
+    },
+    {
+      "italian": "generoso",
+      "english": "generous",
+      "category": "Word building examples"
+    },
+    {
+      "italian": "generosità",
+      "english": "generosity",
+      "category": "Word building examples"
+    },
+    {
+      "italian": "creatività",
+      "english": "creativity",
+      "category": "Word building examples"
+    },
+    {
+      "italian": "attivo",
+      "english": "active",
+      "category": "Word building examples"
+    },
+    {
+      "italian": "attività",
+      "english": "activity",
+      "category": "Word building examples"
+    },
+    {
+      "italian": "attenzione",
+      "english": "attention",
+      "category": "Word building examples"
+    },
+    {
+      "italian": "zero",
+      "english": "0",
       "category": "Numbers"
     },
     {
+      "italian": "uno",
+      "english": "1",
+      "category": "Numbers"
+    },
+    {
+      "italian": "due",
+      "english": "2",
+      "category": "Numbers",
+      "id": "[\"due\",\"two\"]",
+      "note": "two"
+    },
+    {
       "italian": "tre",
-      "english": "three",
+      "english": "3",
+      "category": "Numbers",
+      "id": "[\"tre\",\"three\"]",
+      "note": "three"
+    },
+    {
+      "italian": "quattro",
+      "english": "4",
+      "category": "Numbers"
+    },
+    {
+      "italian": "cinque",
+      "english": "5",
+      "category": "Numbers"
+    },
+    {
+      "italian": "sei",
+      "english": "6",
+      "category": "Numbers"
+    },
+    {
+      "italian": "sette",
+      "english": "7",
       "category": "Numbers"
     },
     {
       "italian": "otto",
-      "english": "eight",
+      "english": "8",
+      "category": "Numbers",
+      "id": "[\"otto\",\"eight\"]",
+      "note": "eight"
+    },
+    {
+      "italian": "nove",
+      "english": "9",
       "category": "Numbers"
     },
     {
       "italian": "dieci",
-      "english": "ten",
+      "english": "10",
+      "category": "Numbers",
+      "id": "[\"dieci\",\"ten\"]",
+      "note": "ten"
+    },
+    {
+      "italian": "undici",
+      "english": "11",
+      "category": "Numbers"
+    },
+    {
+      "italian": "dodici",
+      "english": "12",
+      "category": "Numbers"
+    },
+    {
+      "italian": "tredici",
+      "english": "13",
+      "category": "Numbers"
+    },
+    {
+      "italian": "quattordici",
+      "english": "14",
+      "category": "Numbers"
+    },
+    {
+      "italian": "quindici",
+      "english": "15",
+      "category": "Numbers"
+    },
+    {
+      "italian": "sedici",
+      "english": "16",
+      "category": "Numbers"
+    },
+    {
+      "italian": "diciassette",
+      "english": "17",
+      "category": "Numbers"
+    },
+    {
+      "italian": "diciotto",
+      "english": "18",
+      "category": "Numbers"
+    },
+    {
+      "italian": "diciannove",
+      "english": "19",
+      "category": "Numbers"
+    },
+    {
+      "italian": "venti",
+      "english": "20",
+      "category": "Numbers"
+    },
+    {
+      "italian": "ventuno",
+      "english": "21",
+      "category": "Numbers"
+    },
+    {
+      "italian": "ventidue",
+      "english": "22",
+      "category": "Numbers"
+    },
+    {
+      "italian": "ventitré",
+      "english": "23",
+      "category": "Numbers"
+    },
+    {
+      "italian": "ventiquattro",
+      "english": "24",
+      "category": "Numbers"
+    },
+    {
+      "italian": "venticinque",
+      "english": "25",
+      "category": "Numbers"
+    },
+    {
+      "italian": "ventisei",
+      "english": "26",
+      "category": "Numbers"
+    },
+    {
+      "italian": "ventisette",
+      "english": "27",
+      "category": "Numbers"
+    },
+    {
+      "italian": "ventotto",
+      "english": "28",
+      "category": "Numbers"
+    },
+    {
+      "italian": "ventinove",
+      "english": "29",
+      "category": "Numbers"
+    },
+    {
+      "italian": "trenta",
+      "english": "30",
+      "category": "Numbers"
+    },
+    {
+      "italian": "trentuno",
+      "english": "31",
+      "category": "Numbers"
+    },
+    {
+      "italian": "trentadue",
+      "english": "32",
+      "category": "Numbers"
+    },
+    {
+      "italian": "trentatré",
+      "english": "33",
+      "category": "Numbers"
+    },
+    {
+      "italian": "trentaquattro",
+      "english": "34",
+      "category": "Numbers"
+    },
+    {
+      "italian": "trentacinque",
+      "english": "35",
+      "category": "Numbers"
+    },
+    {
+      "italian": "trentasei",
+      "english": "36",
+      "category": "Numbers"
+    },
+    {
+      "italian": "trentasette",
+      "english": "37",
+      "category": "Numbers"
+    },
+    {
+      "italian": "trentotto",
+      "english": "38",
+      "category": "Numbers"
+    },
+    {
+      "italian": "trentanove",
+      "english": "39",
+      "category": "Numbers"
+    },
+    {
+      "italian": "quaranta",
+      "english": "40",
+      "category": "Numbers"
+    },
+    {
+      "italian": "quarantuno",
+      "english": "41",
+      "category": "Numbers"
+    },
+    {
+      "italian": "quarantadue",
+      "english": "42",
+      "category": "Numbers"
+    },
+    {
+      "italian": "quarantatré",
+      "english": "43",
+      "category": "Numbers"
+    },
+    {
+      "italian": "quarantaquattro",
+      "english": "44",
+      "category": "Numbers"
+    },
+    {
+      "italian": "quarantacinque",
+      "english": "45",
+      "category": "Numbers"
+    },
+    {
+      "italian": "quarantasei",
+      "english": "46",
+      "category": "Numbers"
+    },
+    {
+      "italian": "quarantasette",
+      "english": "47",
+      "category": "Numbers"
+    },
+    {
+      "italian": "quarantotto",
+      "english": "48",
+      "category": "Numbers"
+    },
+    {
+      "italian": "quarantanove",
+      "english": "49",
       "category": "Numbers"
     },
     {
       "italian": "cinquanta",
-      "english": "fifty",
+      "english": "50",
+      "category": "Numbers",
+      "id": "[\"cinquanta\",\"fifty\"]",
+      "note": "fifty"
+    },
+    {
+      "italian": "cinquantuno",
+      "english": "51",
+      "category": "Numbers"
+    },
+    {
+      "italian": "cinquantadue",
+      "english": "52",
+      "category": "Numbers"
+    },
+    {
+      "italian": "cinquantatré",
+      "english": "53",
+      "category": "Numbers"
+    },
+    {
+      "italian": "cinquantaquattro",
+      "english": "54",
+      "category": "Numbers"
+    },
+    {
+      "italian": "cinquantacinque",
+      "english": "55",
+      "category": "Numbers"
+    },
+    {
+      "italian": "cinquantasei",
+      "english": "56",
+      "category": "Numbers"
+    },
+    {
+      "italian": "cinquantasette",
+      "english": "57",
+      "category": "Numbers"
+    },
+    {
+      "italian": "cinquantotto",
+      "english": "58",
+      "category": "Numbers"
+    },
+    {
+      "italian": "cinquantanove",
+      "english": "59",
+      "category": "Numbers"
+    },
+    {
+      "italian": "sessanta",
+      "english": "60",
+      "category": "Numbers"
+    },
+    {
+      "italian": "sessantuno",
+      "english": "61",
+      "category": "Numbers"
+    },
+    {
+      "italian": "sessantadue",
+      "english": "62",
+      "category": "Numbers"
+    },
+    {
+      "italian": "sessantatré",
+      "english": "63",
+      "category": "Numbers"
+    },
+    {
+      "italian": "sessantaquattro",
+      "english": "64",
+      "category": "Numbers"
+    },
+    {
+      "italian": "sessantacinque",
+      "english": "65",
+      "category": "Numbers"
+    },
+    {
+      "italian": "sessantasei",
+      "english": "66",
+      "category": "Numbers"
+    },
+    {
+      "italian": "sessantasette",
+      "english": "67",
+      "category": "Numbers"
+    },
+    {
+      "italian": "sessantotto",
+      "english": "68",
+      "category": "Numbers"
+    },
+    {
+      "italian": "sessantanove",
+      "english": "69",
+      "category": "Numbers"
+    },
+    {
+      "italian": "settanta",
+      "english": "70",
+      "category": "Numbers"
+    },
+    {
+      "italian": "settantuno",
+      "english": "71",
+      "category": "Numbers"
+    },
+    {
+      "italian": "settantadue",
+      "english": "72",
+      "category": "Numbers"
+    },
+    {
+      "italian": "settantatré",
+      "english": "73",
+      "category": "Numbers"
+    },
+    {
+      "italian": "settantaquattro",
+      "english": "74",
+      "category": "Numbers"
+    },
+    {
+      "italian": "settantacinque",
+      "english": "75",
+      "category": "Numbers"
+    },
+    {
+      "italian": "settantasei",
+      "english": "76",
+      "category": "Numbers"
+    },
+    {
+      "italian": "settantasette",
+      "english": "77",
+      "category": "Numbers"
+    },
+    {
+      "italian": "settantotto",
+      "english": "78",
+      "category": "Numbers"
+    },
+    {
+      "italian": "settantanove",
+      "english": "79",
+      "category": "Numbers"
+    },
+    {
+      "italian": "ottanta",
+      "english": "80",
+      "category": "Numbers"
+    },
+    {
+      "italian": "ottantuno",
+      "english": "81",
+      "category": "Numbers"
+    },
+    {
+      "italian": "ottantadue",
+      "english": "82",
+      "category": "Numbers"
+    },
+    {
+      "italian": "ottantatré",
+      "english": "83",
+      "category": "Numbers"
+    },
+    {
+      "italian": "ottantaquattro",
+      "english": "84",
+      "category": "Numbers"
+    },
+    {
+      "italian": "ottantacinque",
+      "english": "85",
+      "category": "Numbers"
+    },
+    {
+      "italian": "ottantasei",
+      "english": "86",
+      "category": "Numbers"
+    },
+    {
+      "italian": "ottantasette",
+      "english": "87",
+      "category": "Numbers"
+    },
+    {
+      "italian": "ottantotto",
+      "english": "88",
+      "category": "Numbers"
+    },
+    {
+      "italian": "ottantanove",
+      "english": "89",
+      "category": "Numbers"
+    },
+    {
+      "italian": "novanta",
+      "english": "90",
+      "category": "Numbers"
+    },
+    {
+      "italian": "novantuno",
+      "english": "91",
+      "category": "Numbers"
+    },
+    {
+      "italian": "novantadue",
+      "english": "92",
+      "category": "Numbers"
+    },
+    {
+      "italian": "novantatré",
+      "english": "93",
+      "category": "Numbers"
+    },
+    {
+      "italian": "novantaquattro",
+      "english": "94",
+      "category": "Numbers"
+    },
+    {
+      "italian": "novantacinque",
+      "english": "95",
+      "category": "Numbers"
+    },
+    {
+      "italian": "novantasei",
+      "english": "96",
+      "category": "Numbers"
+    },
+    {
+      "italian": "novantasette",
+      "english": "97",
+      "category": "Numbers"
+    },
+    {
+      "italian": "novantotto",
+      "english": "98",
+      "category": "Numbers"
+    },
+    {
+      "italian": "novantanove",
+      "english": "99",
       "category": "Numbers"
     },
     {
       "italian": "cento",
-      "english": "one hundred",
+      "english": "100",
+      "category": "Numbers",
+      "id": "[\"cento\",\"one hundred\"]",
+      "note": "one hundred"
+    },
+    {
+      "italian": "duecento",
+      "english": "200",
+      "category": "Numbers"
+    },
+    {
+      "italian": "trecento",
+      "english": "300",
+      "category": "Numbers"
+    },
+    {
+      "italian": "quattrocento",
+      "english": "400",
+      "category": "Numbers"
+    },
+    {
+      "italian": "cinquecento",
+      "english": "500",
+      "category": "Numbers"
+    },
+    {
+      "italian": "seicento",
+      "english": "600",
+      "category": "Numbers"
+    },
+    {
+      "italian": "settecento",
+      "english": "700",
+      "category": "Numbers"
+    },
+    {
+      "italian": "ottocento",
+      "english": "800",
+      "category": "Numbers"
+    },
+    {
+      "italian": "novecento",
+      "english": "900",
+      "category": "Numbers"
+    },
+    {
+      "italian": "mille",
+      "english": "1,000",
+      "category": "Numbers"
+    },
+    {
+      "italian": "duemila",
+      "english": "2,000",
+      "category": "Numbers"
+    },
+    {
+      "italian": "diecimila",
+      "english": "10,000",
+      "category": "Numbers"
+    },
+    {
+      "italian": "centomila",
+      "english": "100,000",
+      "category": "Numbers"
+    },
+    {
+      "italian": "un milione",
+      "english": "1,000,000",
+      "category": "Numbers"
+    },
+    {
+      "italian": "un miliardo",
+      "english": "1,000,000,000",
       "category": "Numbers"
     }
   ],
@@ -5384,7 +7131,9 @@ const APP_DATA = {
       "participles": [
         "abitato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "adorare",
@@ -5401,7 +7150,9 @@ const APP_DATA = {
       "participles": [
         "adorato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "aiutare",
@@ -5418,7 +7169,9 @@ const APP_DATA = {
       "participles": [
         "aiutato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "alzarsi",
@@ -5435,7 +7188,9 @@ const APP_DATA = {
       "participles": [
         "alzato"
       ],
-      "auxiliary": "E"
+      "auxiliary": "E",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "amare",
@@ -5452,7 +7207,9 @@ const APP_DATA = {
       "participles": [
         "amato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "andare",
@@ -5469,7 +7226,9 @@ const APP_DATA = {
       "participles": [
         "andato"
       ],
-      "auxiliary": "E"
+      "auxiliary": "E",
+      "irregularPresent": true,
+      "irregularParticiple": false
     },
     {
       "infinitive": "aprire",
@@ -5486,7 +7245,9 @@ const APP_DATA = {
       "participles": [
         "aperto"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": true
     },
     {
       "infinitive": "arrivare",
@@ -5503,7 +7264,9 @@ const APP_DATA = {
       "participles": [
         "arrivato"
       ],
-      "auxiliary": "E"
+      "auxiliary": "E",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "asciugare",
@@ -5520,7 +7283,9 @@ const APP_DATA = {
       "participles": [
         "asciugato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "aspettare",
@@ -5537,7 +7302,9 @@ const APP_DATA = {
       "participles": [
         "aspettato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "avere",
@@ -5554,7 +7321,9 @@ const APP_DATA = {
       "participles": [
         "avuto"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": true,
+      "irregularParticiple": false
     },
     {
       "infinitive": "baciare",
@@ -5571,7 +7340,9 @@ const APP_DATA = {
       "participles": [
         "baciato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "ballare",
@@ -5588,7 +7359,9 @@ const APP_DATA = {
       "participles": [
         "ballato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "bere",
@@ -5605,7 +7378,9 @@ const APP_DATA = {
       "participles": [
         "bevuto"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": true,
+      "irregularParticiple": true
     },
     {
       "infinitive": "camminare",
@@ -5622,7 +7397,9 @@ const APP_DATA = {
       "participles": [
         "camminato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "campeggiare",
@@ -5639,7 +7416,9 @@ const APP_DATA = {
       "participles": [
         "campeggiato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "cantare",
@@ -5656,7 +7435,9 @@ const APP_DATA = {
       "participles": [
         "cantato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "capire",
@@ -5673,7 +7454,9 @@ const APP_DATA = {
       "participles": [
         "capito"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "cenare",
@@ -5690,7 +7473,9 @@ const APP_DATA = {
       "participles": [
         "cenato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "cercare",
@@ -5707,7 +7492,9 @@ const APP_DATA = {
       "participles": [
         "cercato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "chiamarsi",
@@ -5724,7 +7511,9 @@ const APP_DATA = {
       "participles": [
         "chiamato"
       ],
-      "auxiliary": "E"
+      "auxiliary": "E",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "chiedere",
@@ -5741,7 +7530,9 @@ const APP_DATA = {
       "participles": [
         "chiesto"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": true
     },
     {
       "infinitive": "chiudere",
@@ -5758,7 +7549,9 @@ const APP_DATA = {
       "participles": [
         "chiuso"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": true
     },
     {
       "infinitive": "citare",
@@ -5775,7 +7568,9 @@ const APP_DATA = {
       "participles": [
         "citato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "cliccare",
@@ -5792,7 +7587,9 @@ const APP_DATA = {
       "participles": [
         "cliccato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "comprare",
@@ -5809,7 +7606,9 @@ const APP_DATA = {
       "participles": [
         "comprato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "conoscere",
@@ -5826,7 +7625,9 @@ const APP_DATA = {
       "participles": [
         "conosciuto"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": true,
+      "irregularParticiple": true
     },
     {
       "infinitive": "correre",
@@ -5843,7 +7644,9 @@ const APP_DATA = {
       "participles": [
         "corso"
       ],
-      "auxiliary": "A/E"
+      "auxiliary": "A/E",
+      "irregularPresent": false,
+      "irregularParticiple": true
     },
     {
       "infinitive": "costare",
@@ -5860,7 +7663,9 @@ const APP_DATA = {
       "participles": [
         "costato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "cucinare",
@@ -5877,7 +7682,9 @@ const APP_DATA = {
       "participles": [
         "cucinato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "dare",
@@ -5894,7 +7701,9 @@ const APP_DATA = {
       "participles": [
         "dato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": true,
+      "irregularParticiple": false
     },
     {
       "infinitive": "decorare",
@@ -5911,7 +7720,9 @@ const APP_DATA = {
       "participles": [
         "decorato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "desiderare",
@@ -5928,7 +7739,9 @@ const APP_DATA = {
       "participles": [
         "desiderato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "dipendere",
@@ -5945,7 +7758,9 @@ const APP_DATA = {
       "participles": [
         "dipeso"
       ],
-      "auxiliary": "E"
+      "auxiliary": "E",
+      "irregularPresent": false,
+      "irregularParticiple": true
     },
     {
       "infinitive": "dipingere",
@@ -5962,7 +7777,9 @@ const APP_DATA = {
       "participles": [
         "dipinto"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": true
     },
     {
       "infinitive": "dire",
@@ -5979,7 +7796,9 @@ const APP_DATA = {
       "participles": [
         "detto"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": true,
+      "irregularParticiple": true
     },
     {
       "infinitive": "disegnare",
@@ -5996,7 +7815,9 @@ const APP_DATA = {
       "participles": [
         "disegnato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "dispiacere",
@@ -6013,7 +7834,9 @@ const APP_DATA = {
       "participles": [
         "dispiaciuto"
       ],
-      "auxiliary": "E"
+      "auxiliary": "E",
+      "irregularPresent": true,
+      "irregularParticiple": true
     },
     {
       "infinitive": "dormire",
@@ -6030,7 +7853,9 @@ const APP_DATA = {
       "participles": [
         "dormito"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "dovere",
@@ -6047,7 +7872,9 @@ const APP_DATA = {
       "participles": [
         "dovuto"
       ],
-      "auxiliary": "See note"
+      "auxiliary": "See note",
+      "irregularPresent": true,
+      "irregularParticiple": false
     },
     {
       "infinitive": "entrare",
@@ -6064,7 +7891,9 @@ const APP_DATA = {
       "participles": [
         "entrato"
       ],
-      "auxiliary": "E"
+      "auxiliary": "E",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "essere",
@@ -6081,7 +7910,9 @@ const APP_DATA = {
       "participles": [
         "stato"
       ],
-      "auxiliary": "E"
+      "auxiliary": "E",
+      "irregularPresent": true,
+      "irregularParticiple": true
     },
     {
       "infinitive": "fare",
@@ -6098,7 +7929,9 @@ const APP_DATA = {
       "participles": [
         "fatto"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": true,
+      "irregularParticiple": true
     },
     {
       "infinitive": "festeggiare",
@@ -6115,7 +7948,9 @@ const APP_DATA = {
       "participles": [
         "festeggiato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "finire",
@@ -6132,7 +7967,9 @@ const APP_DATA = {
       "participles": [
         "finito"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "formare",
@@ -6149,7 +7986,9 @@ const APP_DATA = {
       "participles": [
         "formato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "giocare",
@@ -6166,7 +8005,9 @@ const APP_DATA = {
       "participles": [
         "giocato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "gridare",
@@ -6183,7 +8024,9 @@ const APP_DATA = {
       "participles": [
         "gridato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "guadare",
@@ -6200,7 +8043,9 @@ const APP_DATA = {
       "participles": [
         "guadato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "guardare",
@@ -6217,7 +8062,9 @@ const APP_DATA = {
       "participles": [
         "guardato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "guidare",
@@ -6234,7 +8081,9 @@ const APP_DATA = {
       "participles": [
         "guidato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "imparare",
@@ -6251,7 +8100,9 @@ const APP_DATA = {
       "participles": [
         "imparato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "indicare",
@@ -6268,7 +8119,9 @@ const APP_DATA = {
       "participles": [
         "indicato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "indossare",
@@ -6285,7 +8138,9 @@ const APP_DATA = {
       "participles": [
         "indossato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "iniziare",
@@ -6302,7 +8157,9 @@ const APP_DATA = {
       "participles": [
         "iniziato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "inviare",
@@ -6319,7 +8176,9 @@ const APP_DATA = {
       "participles": [
         "inviato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "invitare",
@@ -6336,7 +8195,9 @@ const APP_DATA = {
       "participles": [
         "invitato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "lavare",
@@ -6353,7 +8214,9 @@ const APP_DATA = {
       "participles": [
         "lavato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "lavorare",
@@ -6370,7 +8233,9 @@ const APP_DATA = {
       "participles": [
         "lavorato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "leggere",
@@ -6387,7 +8252,9 @@ const APP_DATA = {
       "participles": [
         "letto"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": true
     },
     {
       "infinitive": "liberare",
@@ -6404,7 +8271,9 @@ const APP_DATA = {
       "participles": [
         "liberato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "mangiare",
@@ -6421,7 +8290,9 @@ const APP_DATA = {
       "participles": [
         "mangiato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "mettere",
@@ -6438,7 +8309,9 @@ const APP_DATA = {
       "participles": [
         "messo"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": true
     },
     {
       "infinitive": "mettersi",
@@ -6455,7 +8328,9 @@ const APP_DATA = {
       "participles": [
         "messo"
       ],
-      "auxiliary": "E"
+      "auxiliary": "E",
+      "irregularPresent": false,
+      "irregularParticiple": true
     },
     {
       "infinitive": "mostrare",
@@ -6472,7 +8347,9 @@ const APP_DATA = {
       "participles": [
         "mostrato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "nevicare",
@@ -6489,7 +8366,9 @@ const APP_DATA = {
       "participles": [
         "nevicato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "noleggiare",
@@ -6506,7 +8385,9 @@ const APP_DATA = {
       "participles": [
         "noleggiato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "nuotare",
@@ -6523,7 +8404,9 @@ const APP_DATA = {
       "participles": [
         "nuotato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "odiare",
@@ -6540,7 +8423,9 @@ const APP_DATA = {
       "participles": [
         "odiato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "ordinare",
@@ -6557,7 +8442,9 @@ const APP_DATA = {
       "participles": [
         "ordinato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "organizzare",
@@ -6574,7 +8461,9 @@ const APP_DATA = {
       "participles": [
         "organizzato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "pagare",
@@ -6591,7 +8480,9 @@ const APP_DATA = {
       "participles": [
         "pagato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "parlare",
@@ -6608,7 +8499,9 @@ const APP_DATA = {
       "participles": [
         "parlato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "partire",
@@ -6625,7 +8518,9 @@ const APP_DATA = {
       "participles": [
         "partito"
       ],
-      "auxiliary": "E"
+      "auxiliary": "E",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "passare",
@@ -6642,7 +8537,9 @@ const APP_DATA = {
       "participles": [
         "passato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "passeggiare",
@@ -6659,7 +8556,9 @@ const APP_DATA = {
       "participles": [
         "passeggiato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "pattinare",
@@ -6676,7 +8575,9 @@ const APP_DATA = {
       "participles": [
         "pattinato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "pensare",
@@ -6693,7 +8594,9 @@ const APP_DATA = {
       "participles": [
         "pensato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "perdere",
@@ -6711,7 +8614,9 @@ const APP_DATA = {
         "perso",
         "perduto"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": true
     },
     {
       "infinitive": "pescare",
@@ -6728,7 +8633,9 @@ const APP_DATA = {
       "participles": [
         "pescato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "piacere",
@@ -6745,7 +8652,9 @@ const APP_DATA = {
       "participles": [
         "piaciuto"
       ],
-      "auxiliary": "E"
+      "auxiliary": "E",
+      "irregularPresent": true,
+      "irregularParticiple": true
     },
     {
       "infinitive": "piangere",
@@ -6762,7 +8671,9 @@ const APP_DATA = {
       "participles": [
         "pianto"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": true
     },
     {
       "infinitive": "piovere",
@@ -6774,7 +8685,9 @@ const APP_DATA = {
       "participles": [
         "piovuto"
       ],
-      "auxiliary": "A/E"
+      "auxiliary": "A/E",
+      "irregularPresent": true,
+      "irregularParticiple": false
     },
     {
       "infinitive": "portare",
@@ -6791,7 +8704,9 @@ const APP_DATA = {
       "participles": [
         "portato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "potere",
@@ -6808,7 +8723,9 @@ const APP_DATA = {
       "participles": [
         "potuto"
       ],
-      "auxiliary": "See note"
+      "auxiliary": "See note",
+      "irregularPresent": true,
+      "irregularParticiple": false
     },
     {
       "infinitive": "pranzare",
@@ -6825,7 +8742,9 @@ const APP_DATA = {
       "participles": [
         "pranzato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "preferire",
@@ -6842,7 +8761,9 @@ const APP_DATA = {
       "participles": [
         "preferito"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "prendere",
@@ -6859,7 +8780,9 @@ const APP_DATA = {
       "participles": [
         "preso"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": true
     },
     {
       "infinitive": "prenotare",
@@ -6876,7 +8799,9 @@ const APP_DATA = {
       "participles": [
         "prenotato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "preoccupare",
@@ -6893,7 +8818,9 @@ const APP_DATA = {
       "participles": [
         "preoccupato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "preoccuparsi",
@@ -6910,7 +8837,9 @@ const APP_DATA = {
       "participles": [
         "preoccupato"
       ],
-      "auxiliary": "E"
+      "auxiliary": "E",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "preparare",
@@ -6927,7 +8856,9 @@ const APP_DATA = {
       "participles": [
         "preparato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "presentare",
@@ -6944,7 +8875,9 @@ const APP_DATA = {
       "participles": [
         "presentato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "pulire",
@@ -6961,7 +8894,9 @@ const APP_DATA = {
       "participles": [
         "pulito"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "regalare",
@@ -6978,7 +8913,9 @@ const APP_DATA = {
       "participles": [
         "regalato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "restare",
@@ -6995,7 +8932,9 @@ const APP_DATA = {
       "participles": [
         "restato"
       ],
-      "auxiliary": "E"
+      "auxiliary": "E",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "ridere",
@@ -7012,7 +8951,9 @@ const APP_DATA = {
       "participles": [
         "riso"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": true
     },
     {
       "infinitive": "riempire",
@@ -7029,7 +8970,9 @@ const APP_DATA = {
       "participles": [
         "riempito"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": true,
+      "irregularParticiple": false
     },
     {
       "infinitive": "ringraziare",
@@ -7046,7 +8989,9 @@ const APP_DATA = {
       "participles": [
         "ringraziato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "ripetere",
@@ -7063,7 +9008,9 @@ const APP_DATA = {
       "participles": [
         "ripetuto"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "riposare",
@@ -7080,7 +9027,9 @@ const APP_DATA = {
       "participles": [
         "riposato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "rispondere",
@@ -7097,7 +9046,9 @@ const APP_DATA = {
       "participles": [
         "risposto"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": true
     },
     {
       "infinitive": "sapere",
@@ -7114,7 +9065,9 @@ const APP_DATA = {
       "participles": [
         "saputo"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": true,
+      "irregularParticiple": false
     },
     {
       "infinitive": "scalare",
@@ -7131,7 +9084,9 @@ const APP_DATA = {
       "participles": [
         "scalato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "scegliere",
@@ -7148,7 +9103,9 @@ const APP_DATA = {
       "participles": [
         "scelto"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": true,
+      "irregularParticiple": true
     },
     {
       "infinitive": "sciare",
@@ -7165,7 +9122,9 @@ const APP_DATA = {
       "participles": [
         "sciato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "scrivere",
@@ -7182,7 +9141,9 @@ const APP_DATA = {
       "participles": [
         "scritto"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": true
     },
     {
       "infinitive": "scusare",
@@ -7199,7 +9160,9 @@ const APP_DATA = {
       "participles": [
         "scusato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "sentire",
@@ -7216,7 +9179,9 @@ const APP_DATA = {
       "participles": [
         "sentito"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "sentirsi",
@@ -7233,7 +9198,9 @@ const APP_DATA = {
       "participles": [
         "sentito"
       ],
-      "auxiliary": "E"
+      "auxiliary": "E",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "spegnere",
@@ -7250,7 +9217,9 @@ const APP_DATA = {
       "participles": [
         "spento"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": true,
+      "irregularParticiple": true
     },
     {
       "infinitive": "stare",
@@ -7267,7 +9236,9 @@ const APP_DATA = {
       "participles": [
         "stato"
       ],
-      "auxiliary": "E"
+      "auxiliary": "E",
+      "irregularPresent": true,
+      "irregularParticiple": true
     },
     {
       "infinitive": "studiare",
@@ -7284,7 +9255,9 @@ const APP_DATA = {
       "participles": [
         "studiato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "svegliare",
@@ -7301,7 +9274,9 @@ const APP_DATA = {
       "participles": [
         "svegliato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "svegliarsi",
@@ -7318,7 +9293,9 @@ const APP_DATA = {
       "participles": [
         "svegliato"
       ],
-      "auxiliary": "E"
+      "auxiliary": "E",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "svuotare",
@@ -7335,7 +9312,9 @@ const APP_DATA = {
       "participles": [
         "svuotato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "tagliare",
@@ -7352,7 +9331,9 @@ const APP_DATA = {
       "participles": [
         "tagliato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "telefonare",
@@ -7369,7 +9350,9 @@ const APP_DATA = {
       "participles": [
         "telefonato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "tornare",
@@ -7386,7 +9369,9 @@ const APP_DATA = {
       "participles": [
         "tornato"
       ],
-      "auxiliary": "E"
+      "auxiliary": "E",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "trovare",
@@ -7403,7 +9388,9 @@ const APP_DATA = {
       "participles": [
         "trovato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "usare",
@@ -7420,7 +9407,9 @@ const APP_DATA = {
       "participles": [
         "usato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "uscire",
@@ -7437,7 +9426,9 @@ const APP_DATA = {
       "participles": [
         "uscito"
       ],
-      "auxiliary": "E"
+      "auxiliary": "E",
+      "irregularPresent": true,
+      "irregularParticiple": false
     },
     {
       "infinitive": "vedere",
@@ -7455,7 +9446,9 @@ const APP_DATA = {
         "visto",
         "veduto"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": true
     },
     {
       "infinitive": "vendere",
@@ -7472,7 +9465,9 @@ const APP_DATA = {
       "participles": [
         "venduto"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "venire",
@@ -7489,7 +9484,9 @@ const APP_DATA = {
       "participles": [
         "venuto"
       ],
-      "auxiliary": "E"
+      "auxiliary": "E",
+      "irregularPresent": true,
+      "irregularParticiple": true
     },
     {
       "infinitive": "viaggiare",
@@ -7506,7 +9503,9 @@ const APP_DATA = {
       "participles": [
         "viaggiato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "visitare",
@@ -7523,7 +9522,9 @@ const APP_DATA = {
       "participles": [
         "visitato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     },
     {
       "infinitive": "vivere",
@@ -7540,7 +9541,9 @@ const APP_DATA = {
       "participles": [
         "vissuto"
       ],
-      "auxiliary": "A/E"
+      "auxiliary": "A/E",
+      "irregularPresent": false,
+      "irregularParticiple": true
     },
     {
       "infinitive": "volere",
@@ -7557,7 +9560,9 @@ const APP_DATA = {
       "participles": [
         "voluto"
       ],
-      "auxiliary": "See note"
+      "auxiliary": "See note",
+      "irregularPresent": true,
+      "irregularParticiple": false
     },
     {
       "infinitive": "vomitare",
@@ -7574,65 +9579,1082 @@ const APP_DATA = {
       "participles": [
         "vomitato"
       ],
-      "auxiliary": "A"
+      "auxiliary": "A",
+      "irregularPresent": false,
+      "irregularParticiple": false
     }
   ],
   "grammar": [
     {
       "title": "Articles and plurals",
-      "body": "Use the noun’s gender and first sound to choose an article. The labels in Vocabulary show gender after the headword, with the article added where it helps identify the pattern.\n\nMasculine, most consonants — il libro — un libro — i libri\n\nMasculine, z, s + consonant, gn, ps, x or consonantal y — lo zaino — uno zaino — gli zaini\n\nMasculine, vowel — l’amico — un amico — gli amici\n\nFeminine, consonant — la casa — una casa — le case\n\nFeminine, vowel — l’amica — un’amica — le amiche\n\n-o → -i — ragazzo → ragazzi — Common masculine pattern\n\n-a → -e — ragazza → ragazze — Common feminine pattern\n\n-e → -i — lezione → lezioni — Used with both genders\n\n-ca / -ga → -che / -ghe — biblioteca → biblioteche — The h keeps the hard sound\n\n-co / -go → -chi / -ghi or -ci / -gi — fungo → funghi, amico → amici — Learn the plural with the word\n\nSome nouns stay the same — città → città, film → film, foto → foto — Common with accented endings, loanwords and shortened nouns\n\nSome plurals change gender — l’uovo → le uova — Learn the pair together\n\nPartitive articles such as del, della, dei and delle can mean “some”. In del giardino, del means “of the”. In del pane it can mean “some bread”."
+      "body": "Use the noun’s gender and first sound to choose an article. The labels in Vocabulary show gender after the headword, with the article added where it helps identify the pattern.\n\nMasculine, most consonants — il libro — un libro — i libri\n\nMasculine, z, s + consonant, gn, ps, x or consonantal y — lo zaino — uno zaino — gli zaini\n\nMasculine, vowel — l’amico — un amico — gli amici\n\nFeminine, consonant — la casa — una casa — le case\n\nFeminine, vowel — l’amica — un’amica — le amiche\n\n-o → -i — ragazzo → ragazzi — Common masculine pattern\n\n-a → -e — ragazza → ragazze — Common feminine pattern\n\n-e → -i — lezione → lezioni — Used with both genders\n\n-ca / -ga → -che / -ghe — biblioteca → biblioteche — The h keeps the hard sound\n\n-co / -go → -chi / -ghi or -ci / -gi — fungo → funghi, amico → amici — Learn the plural with the word\n\nSome nouns stay the same — città → città, film → film, foto → foto — Common with accented endings, loanwords and shortened nouns\n\nSome plurals change gender — l’uovo → le uova — Learn the pair together\n\nPartitive articles such as del, della, dei and delle can mean “some”. In del giardino, del means “of the”. In del pane it can mean “some bread”.",
+      "sections": [
+        "Use the noun’s gender and first sound to choose an article. The labels in Vocabulary show gender after the headword, with the article added where it helps identify the pattern.",
+        {
+          "headers": [
+            "Noun beginning",
+            "Definite singular",
+            "Indefinite singular",
+            "Definite plural"
+          ],
+          "rows": [
+            [
+              "Masculine, most consonants",
+              "il libro",
+              "un libro",
+              "i libri"
+            ],
+            [
+              "Masculine, z, s + consonant, gn, ps, x or consonantal y",
+              "lo zaino",
+              "uno zaino",
+              "gli zaini"
+            ],
+            [
+              "Masculine, vowel",
+              "l’amico",
+              "un amico",
+              "gli amici"
+            ],
+            [
+              "Feminine, consonant",
+              "la casa",
+              "una casa",
+              "le case"
+            ],
+            [
+              "Feminine, vowel",
+              "l’amica",
+              "un’amica",
+              "le amiche"
+            ]
+          ]
+        },
+        {
+          "headers": [
+            "Pattern",
+            "Example",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "-o → -i",
+              "ragazzo → ragazzi",
+              "Common masculine pattern"
+            ],
+            [
+              "-a → -e",
+              "ragazza → ragazze",
+              "Common feminine pattern"
+            ],
+            [
+              "-e → -i",
+              "lezione → lezioni",
+              "Used with both genders"
+            ],
+            [
+              "-ca / -ga → -che / -ghe",
+              "biblioteca → biblioteche",
+              "The h keeps the hard sound"
+            ],
+            [
+              "-co / -go → -chi / -ghi or -ci / -gi",
+              "fungo → funghi, amico → amici",
+              "Learn the plural with the word"
+            ],
+            [
+              "Some nouns stay the same",
+              "città → città, film → film, foto → foto",
+              "Common with accented endings, loanwords and shortened nouns"
+            ],
+            [
+              "Some plurals change gender",
+              "l’uovo → le uova",
+              "Learn the pair together"
+            ]
+          ]
+        },
+        "Partitive articles such as del, della, dei and delle can mean “some”. In del giardino, del means “of the”. In del pane it can mean “some bread”."
+      ]
     },
     {
       "title": "This and that",
-      "body": "This — questo libro, quest’amico — questa casa, quest’amica\n\nThese — questi libri, questi amici — queste case, queste amiche\n\nThat — quel libro, quello zaino, quell’edificio — quella casa, quell’amica\n\nThose — quei libri, quegli zaini, quegli edifici — quelle case, quelle amiche\n\nBefore nouns, forms of quello follow the same pattern as the definite article. Use quel with il, quello with lo, quell’ with l’, quei with i and quegli with gli. Alone, use quello, quella, quelli and quelle for “that one” and “those ones”."
+      "body": "This — questo libro, quest’amico — questa casa, quest’amica\n\nThese — questi libri, questi amici — queste case, queste amiche\n\nThat — quel libro, quello zaino, quell’edificio — quella casa, quell’amica\n\nThose — quei libri, quegli zaini, quegli edifici — quelle case, quelle amiche\n\nBefore nouns, forms of quello follow the same pattern as the definite article. Use quel with il, quello with lo, quell’ with l’, quei with i and quegli with gli. Alone, use quello, quella, quelli and quelle for “that one” and “those ones”.",
+      "sections": [
+        {
+          "headers": [
+            "Meaning",
+            "Masculine",
+            "Feminine"
+          ],
+          "rows": [
+            [
+              "This",
+              "questo libro, quest’amico",
+              "questa casa, quest’amica"
+            ],
+            [
+              "These",
+              "questi libri, questi amici",
+              "queste case, queste amiche"
+            ],
+            [
+              "That",
+              "quel libro, quello zaino, quell’edificio",
+              "quella casa, quell’amica"
+            ],
+            [
+              "Those",
+              "quei libri, quegli zaini, quegli edifici",
+              "quelle case, quelle amiche"
+            ]
+          ]
+        },
+        "Before nouns, forms of quello follow the same pattern as the definite article. Use quel with il, quello with lo, quell’ with l’, quei with i and quegli with gli. Alone, use quello, quella, quelli and quelle for “that one” and “those ones”."
+      ]
     },
     {
       "title": "Possessives",
-      "body": "My — il mio — la mia — i miei — le mie\n\nYour (tu) — il tuo — la tua — i tuoi — le tue\n\nHis, her, your (Lei) — il suo — la sua — i suoi — le sue\n\nOur — il nostro — la nostra — i nostri — le nostre\n\nYour (voi) — il vostro — la vostra — i vostri — le vostre\n\nTheir — il loro — la loro — i loro — le loro\n\nChoose the form to match the thing owned. La sua bibita can mean his drink, her drink or your drink when speaking formally. With close family in the singular, usually drop the article (mia madre, suo padre). Keep it with loro (la loro madre) and commonly with affectionate forms such as la mia mamma."
+      "body": "My — il mio — la mia — i miei — le mie\n\nYour (tu) — il tuo — la tua — i tuoi — le tue\n\nHis, her, your (Lei) — il suo — la sua — i suoi — le sue\n\nOur — il nostro — la nostra — i nostri — le nostre\n\nYour (voi) — il vostro — la vostra — i vostri — le vostre\n\nTheir — il loro — la loro — i loro — le loro\n\nChoose the form to match the thing owned. La sua bibita can mean his drink, her drink or your drink when speaking formally. With close family in the singular, usually drop the article (mia madre, suo padre). Keep it with loro (la loro madre) and commonly with affectionate forms such as la mia mamma.",
+      "sections": [
+        {
+          "headers": [
+            "Owner",
+            "Masculine singular",
+            "Feminine singular",
+            "Masculine plural",
+            "Feminine plural"
+          ],
+          "rows": [
+            [
+              "My",
+              "il mio",
+              "la mia",
+              "i miei",
+              "le mie"
+            ],
+            [
+              "Your (tu)",
+              "il tuo",
+              "la tua",
+              "i tuoi",
+              "le tue"
+            ],
+            [
+              "His, her, your (Lei)",
+              "il suo",
+              "la sua",
+              "i suoi",
+              "le sue"
+            ],
+            [
+              "Our",
+              "il nostro",
+              "la nostra",
+              "i nostri",
+              "le nostre"
+            ],
+            [
+              "Your (voi)",
+              "il vostro",
+              "la vostra",
+              "i vostri",
+              "le vostre"
+            ],
+            [
+              "Their",
+              "il loro",
+              "la loro",
+              "i loro",
+              "le loro"
+            ]
+          ]
+        },
+        "Choose the form to match the thing owned. La sua bibita can mean his drink, her drink or your drink when speaking formally. With close family in the singular, usually drop the article (mia madre, suo padre). Keep it with loro (la loro madre) and commonly with affectionate forms such as la mia mamma."
+      ]
     },
     {
       "title": "Pronouns and word order",
-      "body": "I — io — mi — mi — mi — mi sento\n\nYou (informal) — tu — ti — ti — ti — ti senti\n\nHe / she / formal you — lui / lei / Lei — lo / la / La — gli / le / Le — si — si sente\n\nWe — noi — ci — ci — ci — ci sentiamo\n\nYou (plural) — voi — vi — vi — vi — vi sentite\n\nThey — loro — li / le — gli or a loro — si — si sentono\n\nSubject pronouns are often omitted. Use them for emphasis or clarity. Formal Lei takes the same verb form as lui and lei.\n\nObject pronoun before a finite verb — Mi vede. — She sees me.\n\nNegative before the object pronoun — Non mi vede. — She doesn’t see me.\n\nStressed pronoun after a preposition — per me, con te, per Lei — for me, with you, for you (formal)\n\nObject pronoun attached to an infinitive — prenderlo, prenderli, aspettarmi — to take it, take them, wait for me\n\nTwo positions with a modal — Lo posso fare. / Posso farlo. — I can do it.\n\nBefore avere in the past — L’ho comprato. / L’ho comprata. — I bought it. The ending agrees with lo or la.\n\nReflexive in the past — Mi sono alzato/a. — I got up.\n\nCi can also mean “there”. C’è = there is and ci sono = there are. With ecco, a pronoun can attach to the end (eccolo, eccola = here it is)."
+      "body": "I — io — mi — mi — mi — mi sento\n\nYou (informal) — tu — ti — ti — ti — ti senti\n\nHe / she / formal you — lui / lei / Lei — lo / la / La — gli / le / Le — si — si sente\n\nWe — noi — ci — ci — ci — ci sentiamo\n\nYou (plural) — voi — vi — vi — vi — vi sentite\n\nThey — loro — li / le — gli or a loro — si — si sentono\n\nSubject pronouns are often omitted. Use them for emphasis or clarity. Formal Lei takes the same verb form as lui and lei.\n\nObject pronoun before a finite verb — Mi vede. — She sees me.\n\nNegative before the object pronoun — Non mi vede. — She doesn’t see me.\n\nStressed pronoun after a preposition — per me, con te, per Lei — for me, with you, for you (formal)\n\nObject pronoun attached to an infinitive — prenderlo, prenderli, aspettarmi — to take it, take them, wait for me\n\nTwo positions with a modal — Lo posso fare. / Posso farlo. — I can do it.\n\nBefore avere in the past — L’ho comprato. / L’ho comprata. — I bought it. The ending agrees with lo or la.\n\nReflexive in the past — Mi sono alzato/a. — I got up.\n\nCi can also mean “there”. C’è = there is and ci sono = there are. With ecco, a pronoun can attach to the end (eccolo, eccola = here it is).",
+      "sections": [
+        {
+          "headers": [
+            "Person",
+            "Subject",
+            "Direct object",
+            "Indirect object",
+            "Reflexive",
+            "Example with sentirsi"
+          ],
+          "rows": [
+            [
+              "I",
+              "io",
+              "mi",
+              "mi",
+              "mi",
+              "mi sento"
+            ],
+            [
+              "You (informal)",
+              "tu",
+              "ti",
+              "ti",
+              "ti",
+              "ti senti"
+            ],
+            [
+              "He / she / formal you",
+              "lui / lei / Lei",
+              "lo / la / La",
+              "gli / le / Le",
+              "si",
+              "si sente"
+            ],
+            [
+              "We",
+              "noi",
+              "ci",
+              "ci",
+              "ci",
+              "ci sentiamo"
+            ],
+            [
+              "You (plural)",
+              "voi",
+              "vi",
+              "vi",
+              "vi",
+              "vi sentite"
+            ],
+            [
+              "They",
+              "loro",
+              "li / le",
+              "gli or a loro",
+              "si",
+              "si sentono"
+            ]
+          ]
+        },
+        "Subject pronouns are often omitted. Use them for emphasis or clarity. Formal Lei takes the same verb form as lui and lei.",
+        {
+          "headers": [
+            "Pattern",
+            "Example",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Object pronoun before a finite verb",
+              "Mi vede.",
+              "She sees me."
+            ],
+            [
+              "Negative before the object pronoun",
+              "Non mi vede.",
+              "She doesn’t see me."
+            ],
+            [
+              "Stressed pronoun after a preposition",
+              "per me, con te, per Lei",
+              "for me, with you, for you (formal)"
+            ],
+            [
+              "Object pronoun attached to an infinitive",
+              "prenderlo, prenderli, aspettarmi",
+              "to take it, take them, wait for me"
+            ],
+            [
+              "Two positions with a modal",
+              "Lo posso fare. / Posso farlo.",
+              "I can do it."
+            ],
+            [
+              "Before avere in the past",
+              "L’ho comprato. / L’ho comprata.",
+              "I bought it. The ending agrees with lo or la."
+            ],
+            [
+              "Reflexive in the past",
+              "Mi sono alzato/a.",
+              "I got up."
+            ]
+          ]
+        },
+        "Ci can also mean “there”. C’è = there is and ci sono = there are. With ecco, a pronoun can attach to the end (eccolo, eccola = here it is)."
+      ]
     },
     {
       "title": "Questions",
-      "body": "chi — who — Chi è lei?\n\nche / cosa / che cosa — what — Che cosa vuoi?\n\ncos’è? — what is it? — Cos’è questo?\n\ncome / com’è — how / what is it like? — Com’è la città?\n\ndove / dov’è — where / where is it? — Dov’è l’aceto?\n\ndi dove — from where — Di dove sei?\n\nquando — when — Quando è l’evento?\n\nda quando — since when, for how long — Da quando sei qui?\n\nperché — why, because — Perché è chiuso?\n\nquale — which — Quale vuoi?\n\nquanto — how much, how many (quanti/e) — Quanto costa?\n\na che ora — at what time — A che ora chiude?\n\nYes or no questions can use the same words as a statement with a rising voice. With a question word, the subject can follow the verb (Dov’è la farmacia?) and is often omitted when obvious.\n\nChe can also mean “that” (so che sei stanca) or introduce an exclamation (Che sorpresa! = What a surprise!)."
+      "body": "chi — who — Chi è lei?\n\nche / cosa / che cosa — what — Che cosa vuoi?\n\ncos’è? — what is it? — Cos’è questo?\n\ncome / com’è — how / what is it like? — Com’è la città?\n\ndove / dov’è — where / where is it? — Dov’è l’aceto?\n\ndi dove — from where — Di dove sei?\n\nquando — when — Quando è l’evento?\n\nda quando — since when, for how long — Da quando sei qui?\n\nperché — why, because — Perché è chiuso?\n\nquale — which — Quale vuoi?\n\nquanto — how much, how many (quanti/e) — Quanto costa?\n\na che ora — at what time — A che ora chiude?\n\nYes or no questions can use the same words as a statement with a rising voice. With a question word, the subject can follow the verb (Dov’è la farmacia?) and is often omitted when obvious.\n\nChe can also mean “that” (so che sei stanca) or introduce an exclamation (Che sorpresa! = What a surprise!).",
+      "sections": [
+        {
+          "headers": [
+            "Form",
+            "Meaning",
+            "Example"
+          ],
+          "rows": [
+            [
+              "chi",
+              "who",
+              "Chi è lei?"
+            ],
+            [
+              "che / cosa / che cosa",
+              "what",
+              "Che cosa vuoi?"
+            ],
+            [
+              "cos’è?",
+              "what is it?",
+              "Cos’è questo?"
+            ],
+            [
+              "come / com’è",
+              "how / what is it like?",
+              "Com’è la città?"
+            ],
+            [
+              "dove / dov’è",
+              "where / where is it?",
+              "Dov’è l’aceto?"
+            ],
+            [
+              "di dove",
+              "from where",
+              "Di dove sei?"
+            ],
+            [
+              "quando",
+              "when",
+              "Quando è l’evento?"
+            ],
+            [
+              "da quando",
+              "since when, for how long",
+              "Da quando sei qui?"
+            ],
+            [
+              "perché",
+              "why, because",
+              "Perché è chiuso?"
+            ],
+            [
+              "quale",
+              "which",
+              "Quale vuoi?"
+            ],
+            [
+              "quanto",
+              "how much, how many (quanti/e)",
+              "Quanto costa?"
+            ],
+            [
+              "a che ora",
+              "at what time",
+              "A che ora chiude?"
+            ]
+          ]
+        },
+        "Yes or no questions can use the same words as a statement with a rising voice. With a question word, the subject can follow the verb (Dov’è la farmacia?) and is often omitted when obvious.",
+        "Che can also mean “that” (so che sei stanca) or introduce an exclamation (Che sorpresa! = What a surprise!)."
+      ]
     },
     {
       "title": "Linking words and quantities",
-      "body": "abbastanza — enough, quite\n\nallora — so, then, well then\n\naltro / altra — other, another (un’altra)\n\nanche / anch’io — also, too / me too\n\nancora — still, again\n\ncomunque — anyway, in any case\n\ncosì — so, like this\n\ndavvero — really\n\ndopo / poi — after, later / then\n\ne / o / ma / però — and / or / but / but, however\n\nesatto — exactly, correct\n\nforse — maybe\n\ngià — already\n\ninsieme — together\n\ninvece — instead\n\nmentre — while\n\nmolto / molta / molti / molte — much, many. For “very”, use invariable molto.\n\nmeno / più — less or minus / more\n\nnon — not, before the verb or object pronoun\n\nogni — every, followed by a singular noun\n\npoco / poca / pochi / poche — little, few, not much, not many\n\nprima di — before\n\npurtroppo — unfortunately\n\nqualcosa / qualcuno — something / someone\n\nchiunque / nessuno — anyone, whoever / no one\n\nquindi — so, therefore\n\nse — if, whether\n\nsolo — only, alone\n\nsoprattutto — especially, above all\n\nstesso / stessa — same (lo stesso, la stessa)\n\ntanto — a lot, so much\n\ntroppo / troppa / troppi / troppe — too much or too many. Use invariable troppo with adjectives or verbs.\n\ntutto / tutti — everything / everyone. With nouns, agree (tutte le mattine).\n\nun po’ / un po’ di — a bit / a bit of, some"
+      "body": "abbastanza — enough, quite\n\nallora — so, then, well then\n\naltro / altra — other, another (un’altra)\n\nanche / anch’io — also, too / me too\n\nancora — still, again\n\ncomunque — anyway, in any case\n\ncosì — so, like this\n\ndavvero — really\n\ndopo / poi — after, later / then\n\ne / o / ma / però — and / or / but / but, however\n\nesatto — exactly, correct\n\nforse — maybe\n\ngià — already\n\ninsieme — together\n\ninvece — instead\n\nmentre — while\n\nmolto / molta / molti / molte — much, many. For “very”, use invariable molto.\n\nmeno / più — less or minus / more\n\nnon — not, before the verb or object pronoun\n\nogni — every, followed by a singular noun\n\npoco / poca / pochi / poche — little, few, not much, not many\n\nprima di — before\n\npurtroppo — unfortunately\n\nqualcosa / qualcuno — something / someone\n\nchiunque / nessuno — anyone, whoever / no one\n\nquindi — so, therefore\n\nse — if, whether\n\nsolo — only, alone\n\nsoprattutto — especially, above all\n\nstesso / stessa — same (lo stesso, la stessa)\n\ntanto — a lot, so much\n\ntroppo / troppa / troppi / troppe — too much or too many. Use invariable troppo with adjectives or verbs.\n\ntutto / tutti — everything / everyone. With nouns, agree (tutte le mattine).\n\nun po’ / un po’ di — a bit / a bit of, some",
+      "sections": [
+        {
+          "headers": [
+            "Italian",
+            "English or use"
+          ],
+          "rows": [
+            [
+              "abbastanza",
+              "enough, quite"
+            ],
+            [
+              "allora",
+              "so, then, well then"
+            ],
+            [
+              "altro / altra",
+              "other, another (un’altra)"
+            ],
+            [
+              "anche / anch’io",
+              "also, too / me too"
+            ],
+            [
+              "ancora",
+              "still, again"
+            ],
+            [
+              "comunque",
+              "anyway, in any case"
+            ],
+            [
+              "così",
+              "so, like this"
+            ],
+            [
+              "davvero",
+              "really"
+            ],
+            [
+              "dopo / poi",
+              "after, later / then"
+            ],
+            [
+              "e / o / ma / però",
+              "and / or / but / but, however"
+            ],
+            [
+              "esatto",
+              "exactly, correct"
+            ],
+            [
+              "forse",
+              "maybe"
+            ],
+            [
+              "già",
+              "already"
+            ],
+            [
+              "insieme",
+              "together"
+            ],
+            [
+              "invece",
+              "instead"
+            ],
+            [
+              "mentre",
+              "while"
+            ],
+            [
+              "molto / molta / molti / molte",
+              "much, many. For “very”, use invariable molto."
+            ],
+            [
+              "meno / più",
+              "less or minus / more"
+            ],
+            [
+              "non",
+              "not, before the verb or object pronoun"
+            ],
+            [
+              "ogni",
+              "every, followed by a singular noun"
+            ],
+            [
+              "poco / poca / pochi / poche",
+              "little, few, not much, not many"
+            ],
+            [
+              "prima di",
+              "before"
+            ],
+            [
+              "purtroppo",
+              "unfortunately"
+            ],
+            [
+              "qualcosa / qualcuno",
+              "something / someone"
+            ],
+            [
+              "chiunque / nessuno",
+              "anyone, whoever / no one"
+            ],
+            [
+              "quindi",
+              "so, therefore"
+            ],
+            [
+              "se",
+              "if, whether"
+            ],
+            [
+              "solo",
+              "only, alone"
+            ],
+            [
+              "soprattutto",
+              "especially, above all"
+            ],
+            [
+              "stesso / stessa",
+              "same (lo stesso, la stessa)"
+            ],
+            [
+              "tanto",
+              "a lot, so much"
+            ],
+            [
+              "troppo / troppa / troppi / troppe",
+              "too much or too many. Use invariable troppo with adjectives or verbs."
+            ],
+            [
+              "tutto / tutti",
+              "everything / everyone. With nouns, agree (tutte le mattine)."
+            ],
+            [
+              "un po’ / un po’ di",
+              "a bit / a bit of, some"
+            ]
+          ]
+        }
+      ]
     },
     {
       "title": "Prepositions",
-      "body": "a — to, at or in a city — a Roma, a scuola\n\nin — in or to a country, or inside — in Italia, in cucina\n\nda — from, at someone’s place, since or for a period still continuing — da Roma, da Maria, da due ore\n\ndi — of, from, made of — di Roma, di legno\n\nper — for, through, destination or duration — lavoro per una banca, per affari, per due notti\n\ncon — with, by means of — con bagno, con la carta di credito\n\nsu — on, about — sulla mappa\n\ntra / fra — between, among, in (time from now) — tra due ore\n\na — al — allo — all’ — alla — ai — agli — alle\n\ndi — del — dello — dell’ — della — dei — degli — delle\n\nda — dal — dallo — dall’ — dalla — dai — dagli — dalle\n\nin — nel — nello — nell’ — nella — nei — negli — nelle\n\nsu — sul — sullo — sull’ — sulla — sui — sugli — sulle\n\nLearn common combinations as units, such as a casa, a letto, in centro, in spiaggia and in contanti."
+      "body": "a — to, at or in a city — a Roma, a scuola\n\nin — in or to a country, or inside — in Italia, in cucina\n\nda — from, at someone’s place, since or for a period still continuing — da Roma, da Maria, da due ore\n\ndi — of, from, made of — di Roma, di legno\n\nper — for, through, destination or duration — lavoro per una banca, per affari, per due notti\n\ncon — with, by means of — con bagno, con la carta di credito\n\nsu — on, about — sulla mappa\n\ntra / fra — between, among, in (time from now) — tra due ore\n\na — al — allo — all’ — alla — ai — agli — alle\n\ndi — del — dello — dell’ — della — dei — degli — delle\n\nda — dal — dallo — dall’ — dalla — dai — dagli — dalle\n\nin — nel — nello — nell’ — nella — nei — negli — nelle\n\nsu — sul — sullo — sull’ — sulla — sui — sugli — sulle\n\nLearn common combinations as units, such as a casa, a letto, in centro, in spiaggia and in contanti.",
+      "sections": [
+        {
+          "headers": [
+            "Form",
+            "Common use",
+            "Example"
+          ],
+          "rows": [
+            [
+              "a",
+              "to, at or in a city",
+              "a Roma, a scuola"
+            ],
+            [
+              "in",
+              "in or to a country, or inside",
+              "in Italia, in cucina"
+            ],
+            [
+              "da",
+              "from, at someone’s place, since or for a period still continuing",
+              "da Roma, da Maria, da due ore"
+            ],
+            [
+              "di",
+              "of, from, made of",
+              "di Roma, di legno"
+            ],
+            [
+              "per",
+              "for, through, destination or duration",
+              "lavoro per una banca, per affari, per due notti"
+            ],
+            [
+              "con",
+              "with, by means of",
+              "con bagno, con la carta di credito"
+            ],
+            [
+              "su",
+              "on, about",
+              "sulla mappa"
+            ],
+            [
+              "tra / fra",
+              "between, among, in (time from now)",
+              "tra due ore"
+            ]
+          ]
+        },
+        {
+          "headers": [
+            "Preposition",
+            "il",
+            "lo",
+            "l’",
+            "la",
+            "i",
+            "gli",
+            "le"
+          ],
+          "rows": [
+            [
+              "a",
+              "al",
+              "allo",
+              "all’",
+              "alla",
+              "ai",
+              "agli",
+              "alle"
+            ],
+            [
+              "di",
+              "del",
+              "dello",
+              "dell’",
+              "della",
+              "dei",
+              "degli",
+              "delle"
+            ],
+            [
+              "da",
+              "dal",
+              "dallo",
+              "dall’",
+              "dalla",
+              "dai",
+              "dagli",
+              "dalle"
+            ],
+            [
+              "in",
+              "nel",
+              "nello",
+              "nell’",
+              "nella",
+              "nei",
+              "negli",
+              "nelle"
+            ],
+            [
+              "su",
+              "sul",
+              "sullo",
+              "sull’",
+              "sulla",
+              "sui",
+              "sugli",
+              "sulle"
+            ]
+          ]
+        },
+        "Learn common combinations as units, such as a casa, a letto, in centro, in spiaggia and in contanti."
+      ]
     },
     {
       "title": "Adjective agreement",
-      "body": "-o adjectives — bello / bella — belli / belle\n\n-e adjectives — felice (both genders) — felici (both genders)\n\nKeep a hard c or g sound where required — antica, economica — antiche, economiche\n\nInvariable colours — blu, beige, rosa, viola, argento, oro — i jeans blu\n\nArancione generally agrees in number (arancioni). Adjectives often follow the noun. Common adjectives such as bello can also come before it. Bello before a noun follows article-like forms, as in bel tempo and begli occhi."
+      "body": "-o adjectives — bello / bella — belli / belle\n\n-e adjectives — felice (both genders) — felici (both genders)\n\nKeep a hard c or g sound where required — antica, economica — antiche, economiche\n\nInvariable colours — blu, beige, rosa, viola, argento, oro — i jeans blu\n\nArancione generally agrees in number (arancioni). Adjectives often follow the noun. Common adjectives such as bello can also come before it. Bello before a noun follows article-like forms, as in bel tempo and begli occhi.",
+      "sections": [
+        {
+          "headers": [
+            "Pattern",
+            "Singular",
+            "Plural"
+          ],
+          "rows": [
+            [
+              "-o adjectives",
+              "bello / bella",
+              "belli / belle"
+            ],
+            [
+              "-e adjectives",
+              "felice (both genders)",
+              "felici (both genders)"
+            ],
+            [
+              "Keep a hard c or g sound where required",
+              "antica, economica",
+              "antiche, economiche"
+            ],
+            [
+              "Invariable colours",
+              "blu, beige, rosa, viola, argento, oro",
+              "i jeans blu"
+            ]
+          ]
+        },
+        "Arancione generally agrees in number (arancioni). Adjectives often follow the noun. Common adjectives such as bello can also come before it. Bello before a noun follows article-like forms, as in bel tempo and begli occhi."
+      ]
     },
     {
       "title": "Verb constructions",
-      "body": "volere / potere / dovere + infinitive — Voglio dormire. / Posso cucinare. / Devo lavorare. — I want to sleep. / I can cook. / I have to work.\n\niniziare / imparare + a + infinitive — Inizio a cucinare. / Imparo a nuotare. — I start cooking. / I learn to swim.\n\ncercare + di + infinitive — Cerco di dormire. — I try to sleep.\n\nstare + gerund — Sto cercando di imparare. — I’m trying to learn.\n\nsapere + infinitive / che / se — So nuotare. / So che sei stanca. / Vorrei sapere se è aperto. — I can swim. / I know you’re tired. / I’d like to know whether it’s open.\n\nconoscere + direct object — Conosco Roma. — I’m familiar with Rome.\n\npiacere + thing or activity — Mi piace cucinare. / Mi piacciono i film. — I like cooking. / I like films.\n\na + person + piacere — A mia sorella piace cucinare. — My sister likes cooking.\n\nparlare / telefonare / rispondere + a — Rispondo all’email. — I reply to the email.\n\ndare / portare + thing + a + recipient or destination — Do il libro a mia sorella. / Porto il vino alla festa. — I give my sister the book. / I bring the wine to the party.\n\nvisitare / vedere / mangiare + direct object — Visito Roma. / Vedo un orso. / Mangio una mela. — I visit Rome. / I see a bear. / I eat an apple.\n\navere bisogno di / avere voglia di — Ho bisogno di un taxi. / Ho voglia di uscire. — I need a taxi. / I feel like going out.\n\nqualcosa + da + infinitive — qualcosa da bere — something to drink\n\nnoun + di + contents — un chilo di pere, una bottiglia di vino — a kilo of pears, a bottle of wine"
+      "body": "volere / potere / dovere + infinitive — Voglio dormire. / Posso cucinare. / Devo lavorare. — I want to sleep. / I can cook. / I have to work.\n\niniziare / imparare + a + infinitive — Inizio a cucinare. / Imparo a nuotare. — I start cooking. / I learn to swim.\n\ncercare + di + infinitive — Cerco di dormire. — I try to sleep.\n\nstare + gerund — Sto cercando di imparare. — I’m trying to learn.\n\nsapere + infinitive / che / se — So nuotare. / So che sei stanca. / Vorrei sapere se è aperto. — I can swim. / I know you’re tired. / I’d like to know whether it’s open.\n\nconoscere + direct object — Conosco Roma. — I’m familiar with Rome.\n\npiacere + thing or activity — Mi piace cucinare. / Mi piacciono i film. — I like cooking. / I like films.\n\na + person + piacere — A mia sorella piace cucinare. — My sister likes cooking.\n\nparlare / telefonare / rispondere + a — Rispondo all’email. — I reply to the email.\n\ndare / portare + thing + a + recipient or destination — Do il libro a mia sorella. / Porto il vino alla festa. — I give my sister the book. / I bring the wine to the party.\n\nvisitare / vedere / mangiare + direct object — Visito Roma. / Vedo un orso. / Mangio una mela. — I visit Rome. / I see a bear. / I eat an apple.\n\navere bisogno di / avere voglia di — Ho bisogno di un taxi. / Ho voglia di uscire. — I need a taxi. / I feel like going out.\n\nqualcosa + da + infinitive — qualcosa da bere — something to drink\n\nnoun + di + contents — un chilo di pere, una bottiglia di vino — a kilo of pears, a bottle of wine",
+      "sections": [
+        {
+          "headers": [
+            "Pattern",
+            "Example",
+            "English"
+          ],
+          "rows": [
+            [
+              "volere / potere / dovere + infinitive",
+              "Voglio dormire. / Posso cucinare. / Devo lavorare.",
+              "I want to sleep. / I can cook. / I have to work."
+            ],
+            [
+              "iniziare / imparare + a + infinitive",
+              "Inizio a cucinare. / Imparo a nuotare.",
+              "I start cooking. / I learn to swim."
+            ],
+            [
+              "cercare + di + infinitive",
+              "Cerco di dormire.",
+              "I try to sleep."
+            ],
+            [
+              "stare + gerund",
+              "Sto cercando di imparare.",
+              "I’m trying to learn."
+            ],
+            [
+              "sapere + infinitive / che / se",
+              "So nuotare. / So che sei stanca. / Vorrei sapere se è aperto.",
+              "I can swim. / I know you’re tired. / I’d like to know whether it’s open."
+            ],
+            [
+              "conoscere + direct object",
+              "Conosco Roma.",
+              "I’m familiar with Rome."
+            ],
+            [
+              "piacere + thing or activity",
+              "Mi piace cucinare. / Mi piacciono i film.",
+              "I like cooking. / I like films."
+            ],
+            [
+              "a + person + piacere",
+              "A mia sorella piace cucinare.",
+              "My sister likes cooking."
+            ],
+            [
+              "parlare / telefonare / rispondere + a",
+              "Rispondo all’email.",
+              "I reply to the email."
+            ],
+            [
+              "dare / portare + thing + a + recipient or destination",
+              "Do il libro a mia sorella. / Porto il vino alla festa.",
+              "I give my sister the book. / I bring the wine to the party."
+            ],
+            [
+              "visitare / vedere / mangiare + direct object",
+              "Visito Roma. / Vedo un orso. / Mangio una mela.",
+              "I visit Rome. / I see a bear. / I eat an apple."
+            ],
+            [
+              "avere bisogno di / avere voglia di",
+              "Ho bisogno di un taxi. / Ho voglia di uscire.",
+              "I need a taxi. / I feel like going out."
+            ],
+            [
+              "qualcosa + da + infinitive",
+              "qualcosa da bere",
+              "something to drink"
+            ],
+            [
+              "noun + di + contents",
+              "un chilo di pere, una bottiglia di vino",
+              "a kilo of pears, a bottle of wine"
+            ]
+          ]
+        }
+      ]
     },
     {
       "title": "Telling the time",
-      "body": "Che ore sono? / Che ora è? — What time is it?\n\nÈ l’una. / Sono le due. — It’s one o’clock. / It’s two o’clock.\n\nÈ mezzogiorno. / È mezzanotte. — It’s noon. / It’s midnight.\n\nSono le due e un quarto. — It’s quarter past two.\n\nSono le due e mezza. — It’s half past two.\n\nSono le tre meno un quarto. — It’s quarter to three.\n\nall’una / alle due / per le sette — at one / at two / for seven"
+      "body": "Che ore sono? / Che ora è? — What time is it?\n\nÈ l’una. / Sono le due. — It’s one o’clock. / It’s two o’clock.\n\nÈ mezzogiorno. / È mezzanotte. — It’s noon. / It’s midnight.\n\nSono le due e un quarto. — It’s quarter past two.\n\nSono le due e mezza. — It’s half past two.\n\nSono le tre meno un quarto. — It’s quarter to three.\n\nall’una / alle due / per le sette — at one / at two / for seven",
+      "sections": [
+        {
+          "headers": [
+            "Italian",
+            "English"
+          ],
+          "rows": [
+            [
+              "Che ore sono? / Che ora è?",
+              "What time is it?"
+            ],
+            [
+              "È l’una. / Sono le due.",
+              "It’s one o’clock. / It’s two o’clock."
+            ],
+            [
+              "È mezzogiorno. / È mezzanotte.",
+              "It’s noon. / It’s midnight."
+            ],
+            [
+              "Sono le due e un quarto.",
+              "It’s quarter past two."
+            ],
+            [
+              "Sono le due e mezza.",
+              "It’s half past two."
+            ],
+            [
+              "Sono le tre meno un quarto.",
+              "It’s quarter to three."
+            ],
+            [
+              "all’una / alle due / per le sette",
+              "at one / at two / for seven"
+            ]
+          ]
+        }
+      ]
     },
     {
       "title": "Numbers",
-      "body": "0 — zero — 11 — undici\n\n1 — uno — 12 — dodici\n\n2 — due — 13 — tredici\n\n3 — tre — 14 — quattordici\n\n4 — quattro — 15 — quindici\n\n5 — cinque — 16 — sedici\n\n6 — sei — 17 — diciassette\n\n7 — sette — 18 — diciotto\n\n8 — otto — 19 — diciannove\n\n9 — nove — 20 — venti\n\n10 — dieci — 30 — trenta\n\n40 — quaranta — 50 — cinquanta\n\n60 — sessanta — 70 — settanta\n\n80 — ottanta — 90 — novanta\n\n100 — cento — 200 — duecento\n\n300 — trecento — 1,000 — mille\n\n2,000 — duemila — 10,000 — diecimila\n\n50,000 — cinquantamila — 1,000,000 — un milione\n\nJoin tens and units. The tens usually drop the final vowel before uno and otto (ventuno, ventotto). Final tre in a compound is written tré (ventitré). Ordinals in the notes include primo (first) and secondo (second)."
+      "body": "0 — zero — 11 — undici\n\n1 — uno — 12 — dodici\n\n2 — due — 13 — tredici\n\n3 — tre — 14 — quattordici\n\n4 — quattro — 15 — quindici\n\n5 — cinque — 16 — sedici\n\n6 — sei — 17 — diciassette\n\n7 — sette — 18 — diciotto\n\n8 — otto — 19 — diciannove\n\n9 — nove — 20 — venti\n\n10 — dieci — 30 — trenta\n\n40 — quaranta — 50 — cinquanta\n\n60 — sessanta — 70 — settanta\n\n80 — ottanta — 90 — novanta\n\n100 — cento — 200 — duecento\n\n300 — trecento — 1,000 — mille\n\n2,000 — duemila — 10,000 — diecimila\n\n50,000 — cinquantamila — 1,000,000 — un milione\n\nJoin tens and units. The tens usually drop the final vowel before uno and otto (ventuno, ventotto). Final tre in a compound is written tré (ventitré). Ordinals in the notes include primo (first) and secondo (second).",
+      "sections": [
+        {
+          "headers": [
+            "Number",
+            "Italian",
+            "Number",
+            "Italian"
+          ],
+          "rows": [
+            [
+              "0",
+              "zero",
+              "11",
+              "undici"
+            ],
+            [
+              "1",
+              "uno",
+              "12",
+              "dodici"
+            ],
+            [
+              "2",
+              "due",
+              "13",
+              "tredici"
+            ],
+            [
+              "3",
+              "tre",
+              "14",
+              "quattordici"
+            ],
+            [
+              "4",
+              "quattro",
+              "15",
+              "quindici"
+            ],
+            [
+              "5",
+              "cinque",
+              "16",
+              "sedici"
+            ],
+            [
+              "6",
+              "sei",
+              "17",
+              "diciassette"
+            ],
+            [
+              "7",
+              "sette",
+              "18",
+              "diciotto"
+            ],
+            [
+              "8",
+              "otto",
+              "19",
+              "diciannove"
+            ],
+            [
+              "9",
+              "nove",
+              "20",
+              "venti"
+            ],
+            [
+              "10",
+              "dieci",
+              "30",
+              "trenta"
+            ],
+            [
+              "40",
+              "quaranta",
+              "50",
+              "cinquanta"
+            ],
+            [
+              "60",
+              "sessanta",
+              "70",
+              "settanta"
+            ],
+            [
+              "80",
+              "ottanta",
+              "90",
+              "novanta"
+            ],
+            [
+              "100",
+              "cento",
+              "200",
+              "duecento"
+            ],
+            [
+              "300",
+              "trecento",
+              "1,000",
+              "mille"
+            ],
+            [
+              "2,000",
+              "duemila",
+              "10,000",
+              "diecimila"
+            ],
+            [
+              "50,000",
+              "cinquantamila",
+              "1,000,000",
+              "un milione"
+            ]
+          ]
+        },
+        "Join tens and units. The tens usually drop the final vowel before uno and otto (ventuno, ventotto). Final tre in a compound is written tré (ventitré). Ordinals in the notes include primo (first) and secondo (second)."
+      ]
     },
     {
       "title": "Word building with English cognates",
-      "body": "These patterns from Paul Noble’s review booklet help you recognise related Italian words. Check the actual word and meaning before using a new form. Common -azione nouns can share a stem with an -are verb and its participle, as in preparazione → preparare → preparato.\n\n-ation — -azione — decorazione\n\n-ous — -oso — curioso\n\n-ade — -ata — parata\n\n-ude — -udine — gratitudine\n\n-ure — -ura — cultura\n\n-ible — -ibile — possibile\n\n-able — -abile — probabile\n\n-ant — -ante — elegante\n\n-ent — -ente — presidente\n\n-ary — -ario — salario\n\n-ic / -ical — -ico — tipico\n\n-id — -ido — rapido\n\n-ism — -ismo — pessimismo\n\n-ty — -tà — agilità\n\n-or — -ore — curatore\n\n-ist — -ista — artista\n\n-al — -ale — vitale\n\n-ive — -ivo — creativo"
-    },
-    {
-      "title": "Check these source notes",
-      "body": "guadare, glossed “to watch” — guardare = to watch. Guadare is a separate verb meaning to ford or wade across.\n\npossare — potere = can, to be able to\n\nla tuo — la tua = your or yours with a feminine singular noun\n\nHo bisogna di — Ho bisogno di = I need. Devo + infinitive = I have to.\n\nA che ora chiuda questa università? — A che ora chiude questa università?\n\ncita, glossed “names?” — Likely cita from citare, “to quote, mention or cite”. The original context is unclear.\n\npoco, glossed “cheap” — Poco means little or not much. Costa poco means “it doesn’t cost much”. Economico means inexpensive.\n\nTu sei un uovo bene — Sei una brava persona is a natural way to say “You’re a good person”.\n\nvoce, glossed “song” — Voce means voice. Canzone means song."
+      "body": "These patterns from Paul Noble’s review booklet help you recognise related Italian words. Check the actual word and meaning before using a new form. Common -azione nouns can share a stem with an -are verb and its participle, as in preparazione → preparare → preparato.\n\n-ation — -azione — decorazione\n\n-ous — -oso — curioso\n\n-ade — -ata — parata\n\n-ude — -udine — gratitudine\n\n-ure — -ura — cultura\n\n-ible — -ibile — possibile\n\n-able — -abile — probabile\n\n-ant — -ante — elegante\n\n-ent — -ente — presidente\n\n-ary — -ario — salario\n\n-ic / -ical — -ico — tipico\n\n-id — -ido — rapido\n\n-ism — -ismo — pessimismo\n\n-ty — -tà — agilità\n\n-or — -ore — curatore\n\n-ist — -ista — artista\n\n-al — -ale — vitale\n\n-ive — -ivo — creativo",
+      "sections": [
+        "These patterns from Paul Noble’s review booklet help you recognise related Italian words. Check the actual word and meaning before using a new form. Common -azione nouns can share a stem with an -are verb and its participle, as in preparazione → preparare → preparato.",
+        {
+          "headers": [
+            "English ending",
+            "Common Italian ending",
+            "Italian example"
+          ],
+          "rows": [
+            [
+              "-ation",
+              "-azione",
+              "decorazione"
+            ],
+            [
+              "-ous",
+              "-oso",
+              "curioso"
+            ],
+            [
+              "-ade",
+              "-ata",
+              "parata"
+            ],
+            [
+              "-ude",
+              "-udine",
+              "gratitudine"
+            ],
+            [
+              "-ure",
+              "-ura",
+              "cultura"
+            ],
+            [
+              "-ible",
+              "-ibile",
+              "possibile"
+            ],
+            [
+              "-able",
+              "-abile",
+              "probabile"
+            ],
+            [
+              "-ant",
+              "-ante",
+              "elegante"
+            ],
+            [
+              "-ent",
+              "-ente",
+              "presidente"
+            ],
+            [
+              "-ary",
+              "-ario",
+              "salario"
+            ],
+            [
+              "-ic / -ical",
+              "-ico",
+              "tipico"
+            ],
+            [
+              "-id",
+              "-ido",
+              "rapido"
+            ],
+            [
+              "-ism",
+              "-ismo",
+              "pessimismo"
+            ],
+            [
+              "-ty",
+              "-tà",
+              "agilità"
+            ],
+            [
+              "-or",
+              "-ore",
+              "curatore"
+            ],
+            [
+              "-ist",
+              "-ista",
+              "artista"
+            ],
+            [
+              "-al",
+              "-ale",
+              "vitale"
+            ],
+            [
+              "-ive",
+              "-ivo",
+              "creativo"
+            ]
+          ]
+        }
+      ]
     },
     {
       "title": "Small forms worth noticing",
-      "body": "sì / no — yes / no — Sì, grazie. / No, grazie.\n\nè / e — is / and — È tardi. / Lily e Zari.\n\nbuon / buona — forms of buono in greetings and before some nouns — Buon giorno appears in the notes. Buongiorno is the standard greeting spelling."
+      "body": "sì / no — yes / no — Sì, grazie. / No, grazie.\n\nè / e — is / and — È tardi. / Lily e Zari.\n\nbuon / buona — forms of buono in greetings and before some nouns — Buon giorno appears in the notes. Buongiorno is the standard greeting spelling.",
+      "sections": [
+        {
+          "headers": [
+            "Form",
+            "Use",
+            "Example"
+          ],
+          "rows": [
+            [
+              "sì / no",
+              "yes / no",
+              "Sì, grazie. / No, grazie."
+            ],
+            [
+              "è / e",
+              "is / and",
+              "È tardi. / Lily e Zari."
+            ],
+            [
+              "buon / buona",
+              "forms of buono in greetings and before some nouns",
+              "Buon giorno appears in the notes. Buongiorno is the standard greeting spelling."
+            ]
+          ]
+        }
+      ]
     }
   ]
 };

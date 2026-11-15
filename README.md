@@ -23,3 +23,7 @@ Edit data.js. A vocabulary item needs italian, english and category. The optiona
 Phrases use the same fields. Verb entries include an infinitive, meaning, group, present forms, participles and auxiliary. Use A for avere and E for essere. Entries with context-dependent auxiliaries remain available in reference and are skipped in past-tense drills. Grammar entries have a title and body.
 
 When publishing a future change to app code or study material, bump CACHE_NAME in service-worker.js so the offline files are refreshed together.
+
+## Review and search
+
+Save any revealed flashcard for later and open Saved flashcards from the home screen. Saved cards and missed answers have separate lists. Search under Reference looks through vocabulary, phrases, verbs and grammar. The streak counts consecutive correct answers during your current visit.

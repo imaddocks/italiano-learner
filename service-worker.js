@@ -1,4 +1,4 @@
-const CACHE_NAME = 'italiano-practice-v12';
+const CACHE_NAME = 'italiano-practice-v14';
 const FILES_TO_CACHE = [
   './index.html',
   './styles.css',

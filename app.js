@@ -3,29 +3,45 @@ const pageTitle = document.querySelector('#pageTitle');
 const backButton = document.querySelector('#backButton');
 
 const allItems = [...APP_DATA.vocabulary, ...APP_DATA.phrases];
+const savedCardsKey = 'italiano-saved-flashcards-v1';
+const savedCards = new Set();
+let savedFlashcards = false;
+let streak = 0;
 const reviewKey = 'italiano-practice-mistakes-v1';
 const articlePatterns = [
-  ['il', 'quel', ['cane', 'libro', 'ponte']],
-  ['lo', 'quello', ['zaino', 'specchio', 'squalo']],
-  ['l’', 'quell’', ['amico', 'albero', 'amica', 'isola']],
-  ['la', 'quella', ['casa', 'strada', 'scuola']],
-  ['i', 'quei', ['cani', 'libri', 'ponti']],
-  ['gli', 'quegli', ['amici', 'zaini', 'occhiali']],
-  ['le', 'quelle', ['case', 'strade', 'scuole']]
+  ['il', 'quel', ['cane', 'libro', 'ponte', 'telefono', 'gatto', 'quaderno', 'tavolo', 'balcone', 'cassetto', 'contratto', 'delfino', 'polso', 'rubinetto']],
+  ['lo', 'quello', ['zaino', 'specchio', 'squalo', 'zio', 'studente', 'gnomo', 'psicologo', 'sci', 'stadio', 'spazzolino', 'scoiattolo']],
+  ['l’', 'quell’', ['amico', 'albero', 'amica', 'isola', 'ombrello', 'ape', 'orecchio', 'università', 'aquila', 'anatra', 'armadio', 'astuccio']],
+  ['la', 'quella', ['casa', 'strada', 'scuola', 'matita', 'borsa', 'lavagna', 'stazione', 'coperta', 'parete', 'tartaruga', 'vasca', 'zebra', 'spugna']],
+  ['i', 'quei', ['cani', 'libri', 'ponti', 'telefoni', 'gatti', 'tavoli', 'balconi', 'cassetti', 'contratti', 'delfini', 'rubinetti']],
+  ['gli', 'quegli', ['amici', 'zaini', 'occhiali', 'studenti', 'alberi', 'ombrelli', 'armadi', 'astucci', 'stadi', 'scoiattoli', 'spazzolini']],
+  ['le', 'quelle', ['case', 'strade', 'scuole', 'matite', 'borse', 'isole', 'coperte', 'pareti', 'tartarughe', 'vasche', 'zebre', 'spugne']]
 ];
 const articleQuestions = articlePatterns.flatMap(([article, demonstrative, nouns]) =>
-  nouns.flatMap(noun => [
+  nouns.flatMap(noun => {
+    const plural = ['i', 'gli', 'le'].includes(article);
+    const feminine = article === 'la' || article === 'le' ||
+      ['amica', 'isola', 'ape', 'università', 'aquila', 'anatra'].includes(noun);
+    const near = plural ? (feminine ? 'queste' : 'questi') : (feminine ? 'questa' : 'questo');
+    return [
     makeArticleQuestion('The', noun, article, articlePatterns.map(([form]) => form)),
     makeArticleQuestion(['i', 'gli', 'le'].includes(article) ? 'Those' : 'That', noun, demonstrative,
-      articlePatterns.map(([, form]) => form))
-  ])
+      articlePatterns.map(([, form]) => form)),
+    makeArticleQuestion(plural ? 'These' : 'This', noun, near,
+      ['questo', 'questa', 'questi', 'queste'])
+    ];
+  })
 );
+
+articleQuestions.push(makeArticleQuestion('The', 'orecchie', 'le',
+  articlePatterns.map(([form]) => form)));
 
 function makeArticleQuestion(word, noun, form, choices) {
   const combine = option => option + (option.endsWith('’') ? '' : ' ') + noun;
   return {
     english: `${word} + ${noun}`,
     italian: combine(form),
+    alternatives: word === 'This' && /^[aeiou]/i.test(noun) ? [combine('quest’')] : [],
     choices: choices.map(combine)
   };
 }
@@ -40,6 +56,10 @@ try {
   const saved = JSON.parse(localStorage.getItem(reviewKey) || '[]');
   if (Array.isArray(saved)) mistakes = new Set(saved);
 } catch {}
+try {
+  const saved = JSON.parse(localStorage.getItem(savedCardsKey) || '[]');
+  if (Array.isArray(saved)) saved.forEach(key => savedCards.add(key));
+} catch {}
 let practiceItems = [];
 let practiceMode = 'choose';
 let currentItem;
@@ -51,7 +71,13 @@ function itemKey(item) {
   return item.id || JSON.stringify([item.italian, item.english]);
 }
 
+function updateStreak(correct) {
+  streak = correct ? streak + 1 : 0;
+  document.querySelector('#streak').textContent = `🔥 ${streak} in a row`;
+}
+
 function record(item, correct) {
+  updateStreak(correct);
   if (correct) mistakes.delete(itemKey(item));
   else mistakes.add(itemKey(item));
   saveMistakes();
@@ -70,6 +96,8 @@ function reviewItems() {
 
 function startPractice(mode, items) {
   practiceMode = mode;
+  document.querySelector('#streak').classList.toggle('hidden', mode === 'reveal');
+  app.replaceChildren();
   practiceItems = items;
   queue = [];
   currentItem = undefined;
@@ -98,13 +126,25 @@ const routes = {
   phrases: renderPhrases,
   sentences: renderSentences,
   verbs: renderVerbs,
-  grammar: renderGrammar
+  grammar: renderGrammar,
+  search: renderSearch
 };
 
 function setView(view) {
   backButton.classList.toggle('hidden', view === 'home');
   reviewRound = view === 'review';
+  savedFlashcards = view === 'savedCards';
+  document.querySelector('#streak').classList.toggle('hidden',
+    !['choose', 'type', 'match', 'review', 'present', 'past', 'sentencePractice', 'articles'].includes(view));
   if (practiceModes.includes(view)) startPractice(view, view === 'match' ? APP_DATA.vocabulary : allItems);
+  else if (savedFlashcards) {
+    const items = allItems.filter(item => savedCards.has(itemKey(item)));
+    if (items.length) startPractice('reveal', items);
+    else {
+      setTitle('Saved flashcards');
+      app.innerHTML = '<section class="card"><p>Save a card from Flashcards to review it here.</p></section>';
+    }
+  }
   else if (view === 'articles') startPractice(view, articleQuestions);
   else if (view === 'sentencePractice') startPractice('choose', sentences);
   else if (view === 'present' || view === 'past') startPractice('type', verbQuestions(view));
@@ -124,7 +164,7 @@ document.addEventListener('keydown', event => {
       event.defaultPrevented) return;
   const feedback = app.querySelector('#feedback');
   if (!feedback?.textContent || !feedback.matches('.good, .bad') &&
-      app.querySelector('#typedAnswer')?.readOnly !== true) return;
+      app.querySelector('#check')?.disabled !== true) return;
   const next = app.querySelector('#next');
   if (!next) return;
   event.preventDefault();
@@ -343,7 +383,48 @@ const wordIcons = new Map(Object.entries({
   terribile: '😨', visibile: '👀', volontario: '🤝',
   camicie: '👔', gonne: '👗', guanti: '🧤', scarpe: '👟', stivali: '🥾',
   taglie: '📏', vestiti: '👗', 'carta di credito': '💳', chiavi: '🔑',
-  mobili: '🪑', ceci: '🫘', 'in offerta': '🏷️'
+  mobili: '🪑', ceci: '🫘', 'in offerta': '🏷️',
+  adolescente: '🧑', adulto: '🧑', bisnonno: '👴', bisnonna: '👵',
+  gemello: '👥', farfalla: '🦋', formica: '🐜', ragno: '🕷️',
+  lumaca: '🐌', tartaruga: '🐢', serpente: '🐍', rana: '🐸',
+  coccodrillo: '🐊', delfino: '🐬', balena: '🐋', polpo: '🐙',
+  gabbiano: '🐦', pinguino: '🐧', gallina: '🐔', anatra: '🦆',
+  capra: '🐐', asino: '🫏', zebra: '🦓', rinoceronte: '🦏',
+  riccio: '🦔', pipistrello: '🦇', scoiattolo: '🐿️',
+  portogallo: '🇵🇹', grecia: '🇬🇷', irlanda: '🇮🇪', scozia: '🏴\u{E0067}\u{E0062}\u{E0073}\u{E0063}\u{E0074}\u{E007F}',
+  galles: '🏴\u{E0067}\u{E0062}\u{E0077}\u{E006C}\u{E0073}\u{E007F}', austria: '🇦🇹',
+  belgio: '🇧🇪', 'paesi bassi': '🇳🇱', danimarca: '🇩🇰', svezia: '🇸🇪',
+  norvegia: '🇳🇴', finlandia: '🇫🇮', polonia: '🇵🇱', ungheria: '🇭🇺',
+  croazia: '🇭🇷', romania: '🇷🇴', turchia: '🇹🇷', giappone: '🇯🇵',
+  cina: '🇨🇳', india: '🇮🇳', canada: '🇨🇦', messico: '🇲🇽',
+  brasile: '🇧🇷', argentina: '🇦🇷', australia: '🇦🇺', 'nuova zelanda': '🇳🇿',
+  egitto: '🇪🇬', marocco: '🇲🇦',
+  coperta: '🛏️', lenzuolo: '🛏️', materasso: '🛏️', presa: '🔌',
+  interruttore: '💡', rubinetto: '🚰', vasca: '🛁', secchio: '🪣',
+  spugna: '🧽', straccio: '🧼', 'ferro da stiro': '👔', zerbino: '🚪',
+  felpa: '👕', cravatta: '👔', berretto: '🧢', impermeabile: '🧥',
+  ombrellino: '⛱️', bikini: '👙', ciabatte: '🩴', sandali: '🩴',
+  'scarpe da ginnastica': '👟', orecchini: '💎', tuta: '👟', giubbotto: '🧥',
+  braccio: '💪', polso: '⌚', dito: '☝️', unghia: '💅',
+  orecchio: '👂', dente: '🦷', lingua: '👅', labbro: '👄',
+  cuore: '❤️', sangue: '🩸', osso: '🦴', tosse: '😷',
+  raffreddore: '🤧', cerotto: '🩹', fasciatura: '🩹', medicina: '💊',
+  alunno: '🧑‍🎓', studente: '🧑‍🎓', insegnante: '🧑‍🏫', preside: '🏫',
+  aula: '🏫', astuccio: '✏️', righello: '📏', cartella: '📁',
+  'libro di testo': '📘', pagella: '📄', tesi: '📄', laurea: '🎓',
+  laboratorio: '🧪', contratto: '📝', stipendio: '💶', scadenza: '📅',
+  calcio: '⚽', basket: '🏀', nuoto: '🏊', atletica: '🏃', ciclismo: '🚴',
+  scherma: '🤺', pugilato: '🥊', sci: '🎿', pattinaggio: '⛸️',
+  stadio: '🏟️', 'campo da tennis': '🎾', medaglia: '🏅', trofeo: '🏆',
+  carrello: '🛒', cestino: '🧺', sconto: '🏷️', rimborso: '💶',
+  saldo: '🏷️', etichetta: '🏷️', contanti: '💶', binario: '🚉',
+  incrocio: '🚸', semaforo: '🚦', rotatoria: '🔄', pedaggio: '🛣️',
+  albicocca: '🍑', pesca: '🍑', ciliegia: '🍒', ananas: '🍍',
+  avocado: '🥑', zucchina: '🥒', broccoli: '🥦', piselli: '🫛',
+  'ceci tostati': '🫘', mandorla: '🌰',
+  sereno: '😌', sollevato: '😮‍💨', orgoglioso: '😌', geloso: '😒',
+  alba: '🌅', tramonto: '🌇', decennio: '📅', secolo: '📅', millennio: '📅',
+  giornata: '☀️', creatività: '🎨', attenzione: '⚠️'
 }));
 
 const colourSwatches = new Map(Object.entries({
@@ -409,10 +490,12 @@ function pastForms(verb, person) {
 function verbQuestions(tense) {
   return APP_DATA.verbs.flatMap(verb => Object.entries(verb.forms).flatMap(([person, present]) => {
     const forms = tense === 'past' ? pastForms(verb, person) : [present];
+    const irregular = tense === 'past' ? verb.irregularParticiple : verb.irregularPresent;
     if (!forms.length) return [];
     return [{
       id: `verb:${verb.infinitive}:${tense}:${person}`,
-      english: `${verb.infinitive} · ${pronouns[person]}`,
+      english: `${pronouns[person][0].toUpperCase() + pronouns[person].slice(1)} • ${verb.infinitive}`,
+      detail: `${verb.english} · ${irregular ? 'Irregular' : 'Regular'}`,
       category: tense === 'past' ? 'Passato prossimo' : 'Present tense',
       italian: forms[0], alternatives: forms.slice(1), verb: true
     }];
@@ -471,8 +554,9 @@ function renderHome() {
       <div class="drill-grid">
         ${homeButton('type', '⌨', 'Type Italian')}
         ${homeButton('match', '🧩', 'Match pairs')}
-        ${homeButton('articles', '🔤', 'Article Checker', 'The, that and those')}
+        ${homeButton('articles', '🔤', 'Article Checker', 'The, this, these, that and those')}
         ${homeButton('reveal', '🗂', 'Flashcards')}
+        ${homeButton('savedCards', '🔖', 'Saved flashcards', `${savedCards.size} saved`)}
         ${homeButton('present', '✏️', 'Present tense')}
         ${homeButton('past', '⏳', 'Passato prossimo')}
         ${homeButton('review', '↻', 'Review mistakes', `${count} to review`)}
@@ -481,6 +565,7 @@ function renderHome() {
     <section class="home-section library">
       <h2>Reference</h2>
       <div class="reference-list">
+        ${homeButton('search', '🔍', 'Search') }
         ${homeButton('vocab', '📖', 'Vocabulary')}
         ${homeButton('phrases', '💭', 'Phrases')}
         ${homeButton('verbs', '📝', 'Verb tables')}
@@ -630,6 +715,7 @@ function handleMatchClick(btn) {
     selectedMatch.classList.remove('selected');
     matchedIds.add(btn.dataset.id);
     if (!matchMisses.has(btn.dataset.id)) record(matchItems[Number(btn.dataset.id)], true);
+    else updateStreak(true);
     feedback.textContent = matchedIds.size === matchItems.length ? 'All matched.' : '';
     feedback.className = 'feedback good';
   } else {
@@ -645,10 +731,12 @@ function handleMatchClick(btn) {
 function renderTypeItalian() {
   setTitle(reviewRound ? 'Review mistakes' : 'Type Italian');
   const item = nextItem();
-  app.innerHTML = `
+  const existingInput = app.querySelector('#typedAnswer');
+  if (!existingInput) app.innerHTML = `
     <section class="card">
-      <p class="muted">${item.verb ? escapeHtml(item.category) : "Type the Italian for:"}</p>
-      <div class="prompt">${escapeHtml(item.english)}${wordIcon(item)}</div>
+      <p id="typedInstruction" class="muted"></p>
+      <div id="typedPrompt" class="prompt"></div>
+      <p id="typedDetail" class="small muted"></p>
       <input id="typedAnswer" aria-label="Italian answer" class="answer-box" type="text" autocomplete="off" autocapitalize="none" placeholder="Type Italian here" />
       <p id="feedback" aria-live="polite" class="feedback"></p>
       <div class="grid">
@@ -661,17 +749,25 @@ function renderTypeItalian() {
   `;
 
   const input = document.querySelector('#typedAnswer');
+  app.querySelector('#typedInstruction').textContent = item.verb ? item.category : 'Type the Italian for:';
+  app.querySelector('#typedPrompt').innerHTML = escapeHtml(item.english) + wordIcon(item);
+  app.querySelector('#typedDetail').textContent = item.detail || '';
+  app.querySelector('#typedDetail').hidden = !item.detail;
+  input.value = '';
   const feedback = document.querySelector('#feedback');
   const check = document.querySelector('#check');
   const show = document.querySelector('#show');
+  feedback.textContent = '';
+  feedback.className = 'feedback';
+  check.disabled = false;
+  show.disabled = false;
   function finish(correct) {
     record(item, correct);
-    input.readOnly = true;
     check.disabled = true;
     show.disabled = true;
   }
-  check.addEventListener('click', () => {
-    if (!input.value.trim()) return;
+  check.onclick = () => {
+    if (check.disabled || !input.value.trim()) return;
     const exact = accepted(item, input.value);
     const correction = exact ? undefined : [item.italian, ...(item.alternatives || [])]
       .find(form => oneLetterTypo(normalise(input.value), normalise(form)));
@@ -682,30 +778,31 @@ function renderTypeItalian() {
       exact ? 'Correct.' : `Not quite. Answer: ${item.italian}`;
     feedback.className = `feedback ${correct ? 'good' : 'bad'}`;
     if (correct) advanceAfterCorrect(correction ? 2600 : undefined);
-  });
-  input.addEventListener('keydown', event => {
-    if (event.key === 'Enter' && !event.repeat && !event.isComposing && !input.readOnly) {
+  };
+  input.onkeydown = event => {
+    if (event.key === 'Enter' && !event.repeat && !event.isComposing && !check.disabled) {
       event.preventDefault();
       check.click();
     }
-  });
-  show.addEventListener('click', () => {
+  };
+  show.onclick = () => {
     finish(false);
     feedback.textContent = `Answer: ${item.italian}`;
     feedback.className = 'feedback';
-  });
-  document.querySelector('#next').addEventListener('click', () => nextQuestion(renderTypeItalian));
-  app.querySelector('#resetMistakes')?.addEventListener('click', () => {
+  };
+  document.querySelector('#next').onclick = () => nextQuestion(renderTypeItalian);
+  const reset = app.querySelector('#resetMistakes');
+  if (reset) reset.onclick = () => {
     if (!window.confirm('Clear all saved mistakes?')) return;
     mistakes.clear();
     saveMistakes();
     setView('review');
-  });
-  input.focus();
+  };
+  if (!window.matchMedia('(pointer: coarse)').matches) input.focus({preventScroll: true});
 }
 
 function renderRevealEnglish() {
-  setTitle('Reveal English');
+  setTitle(savedFlashcards ? 'Saved flashcards' : 'Flashcards');
   const item = nextItem();
   app.innerHTML = `
     <section class="card">
@@ -714,7 +811,7 @@ function renderRevealEnglish() {
       <p id="answer" aria-live="polite" class="feedback"></p>
       <div class="grid">
         <button id="reveal" class="primary-button" type="button">Reveal answer</button>
-        <button id="missed" class="ghost-button hidden" type="button">Review this again</button>
+        <button id="missed" class="ghost-button hidden" type="button">${savedCards.has(itemKey(item)) ? 'Remove from saved cards' : 'Save for review'}</button>
         <button id="next" class="ghost-button" type="button">Next</button>
       </div>
     </section>
@@ -723,12 +820,24 @@ function renderRevealEnglish() {
     document.querySelector('#answer').textContent = item.english;
     document.querySelector('#missed').classList.remove('hidden');
   });
-  document.querySelector('#missed').addEventListener('click', () => {
-    record(item, false);
-    document.querySelector('#missed').textContent = 'Added to review';
-    document.querySelector('#missed').disabled = true;
+  document.querySelector('#missed').addEventListener('click', event => {
+    const key = itemKey(item);
+    if (savedCards.has(key)) savedCards.delete(key);
+    else savedCards.add(key);
+    try { localStorage.setItem(savedCardsKey, JSON.stringify([...savedCards])); } catch {}
+    event.currentTarget.textContent = savedCards.has(key) ? 'Remove from saved cards' : 'Save for review';
   });
-  document.querySelector('#next').addEventListener('click', renderRevealEnglish);
+  document.querySelector('#next').addEventListener('click', () => {
+    if (savedFlashcards) {
+      practiceItems = practiceItems.filter(card => savedCards.has(itemKey(card)));
+      queue = queue.filter(card => savedCards.has(itemKey(card)));
+      if (!practiceItems.length) {
+        setView('savedCards');
+        return;
+      }
+    }
+    renderRevealEnglish();
+  });
 }
 
 function categoryToolbar(items, active, callbackName) {
@@ -778,7 +887,7 @@ function filterItems(items, active, query) {
   const q = normalise(query);
   return items.filter(item => {
     const inCategory = active === 'All' || item.category === active;
-    const inSearch = !q || normalise(`${item.label || item.italian} ${item.english} ${item.note || ''}`).includes(q);
+    const inSearch = !q || normalise(`${item.label || item.italian} ${item.english} ${item.note || ''} ${(item.alternatives || []).join(' ')}`).includes(q);
     return inCategory && inSearch;
   });
 }
@@ -837,13 +946,45 @@ function verbCard(verb, index) {
   `;
 }
 
+function renderSearch() {
+  setTitle('Search');
+  app.innerHTML = `<section class="card">
+    <input id="search" class="search-input" aria-label="Search study material" placeholder="Search in Italian or English">
+    <div id="results" aria-live="polite"></div>
+  </section>`;
+  app.querySelector('#search').addEventListener('input', event => {
+    const query = event.target.value.trim();
+    const verbs = APP_DATA.verbs.map(verb => ({
+      italian: verb.infinitive, english: verb.english, note: Object.values(verb.forms).join(' · ')
+    }));
+    const grammar = APP_DATA.grammar.map(note => ({
+      italian: note.title, english: 'Grammar notes', note: note.body
+    }));
+    const results = query ? filterItems([...allItems, ...verbs, ...grammar], 'All', query) : [];
+    app.querySelector('#results').innerHTML = query ? results.map(listRow).join('') ||
+      '<p>No matches.</p>' : '';
+  });
+}
+
+function grammarTable({headers, rows}) {
+  return `<div class="grammar-table-wrap"><table class="grammar-table">
+    <thead><tr>${headers.map(header => `<th scope="col">${escapeHtml(header)}</th>`).join('')}</tr></thead>
+    <tbody>${rows.map(row => `<tr>${row.map(cell => `<td>${escapeHtml(cell)}</td>`).join('')}</tr>`).join('')}</tbody>
+  </table></div>`;
+}
+
 function renderGrammar() {
   setTitle('Grammar Notes');
+  const notes = APP_DATA.grammar;
   app.innerHTML = `
-    <section class="card">
-      ${APP_DATA.grammar.map(note => `<div class="grammar-row"><div class="italian">${escapeHtml(note.title)}</div><div class="english grammar-body">${escapeHtml(note.body)}</div></div>`).join('')}
-    </section>
-  `;
+    <nav class="card grammar-index" aria-label="Grammar sections">
+      ${notes.map((note, index) => `<a href="#grammar-${index}">${escapeHtml(note.title)}</a>`).join('')}
+    </nav>
+    ${notes.map((note, index) => `<section class="card grammar-section" id="grammar-${index}">
+      <h2>${escapeHtml(note.title)}</h2>
+      ${(note.sections || [note.body]).map(section => typeof section === 'string'
+        ? `<p class="grammar-body">${escapeHtml(section)}</p>` : grammarTable(section)).join('')}
+    </section>`).join('')}`;
 }
 
 if ('serviceWorker' in navigator) {
